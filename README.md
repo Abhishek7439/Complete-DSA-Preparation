@@ -159,6 +159,7 @@ Solutions will be added regularly as I continue my DSA preparation.
 | [3934-smallest-unique-subarray](https://github.com/Abhishek7439/Complete-DSA-Preparation/tree/master/3934-smallest-unique-subarray) |
 | [3940-limit-occurrences-in-sorted-array](https://github.com/Abhishek7439/Complete-DSA-Preparation/tree/master/3940-limit-occurrences-in-sorted-array) |
 | [3946-maximum-number-of-items-from-sale-i](https://github.com/Abhishek7439/Complete-DSA-Preparation/tree/master/3946-maximum-number-of-items-from-sale-i) |
+| [3947-maximum-number-of-items-from-sale-ii](https://github.com/Abhishek7439/Complete-DSA-Preparation/tree/master/3947-maximum-number-of-items-from-sale-ii) |
 ## Bit Manipulation
 |  |
 | ------- |
@@ -333,6 +334,7 @@ Solutions will be added regularly as I continue my DSA preparation.
 | [1882-process-tasks-using-servers](https://github.com/Abhishek7439/Complete-DSA-Preparation/tree/master/1882-process-tasks-using-servers) |
 | [3505-minimum-operations-to-make-elements-within-k-subarrays-equal](https://github.com/Abhishek7439/Complete-DSA-Preparation/tree/master/3505-minimum-operations-to-make-elements-within-k-subarrays-equal) |
 | [3691-maximum-total-subarray-value-ii](https://github.com/Abhishek7439/Complete-DSA-Preparation/tree/master/3691-maximum-total-subarray-value-ii) |
+| [3947-maximum-number-of-items-from-sale-ii](https://github.com/Abhishek7439/Complete-DSA-Preparation/tree/master/3947-maximum-number-of-items-from-sale-ii) |
 | [3970-shortest-path-with-at-most-k-consecutive-identical-characters](https://github.com/Abhishek7439/Complete-DSA-Preparation/tree/master/3970-shortest-path-with-at-most-k-consecutive-identical-characters) |
 ## Shortest Path
 |  |
@@ -357,6 +359,7 @@ Solutions will be added regularly as I continue my DSA preparation.
 | [3633-earliest-finish-time-for-land-and-water-rides-i](https://github.com/Abhishek7439/Complete-DSA-Preparation/tree/master/3633-earliest-finish-time-for-land-and-water-rides-i) |
 | [3635-earliest-finish-time-for-land-and-water-rides-ii](https://github.com/Abhishek7439/Complete-DSA-Preparation/tree/master/3635-earliest-finish-time-for-land-and-water-rides-ii) |
 | [3842-toggle-light-bulbs](https://github.com/Abhishek7439/Complete-DSA-Preparation/tree/master/3842-toggle-light-bulbs) |
+| [3947-maximum-number-of-items-from-sale-ii](https://github.com/Abhishek7439/Complete-DSA-Preparation/tree/master/3947-maximum-number-of-items-from-sale-ii) |
 ## Linked List
 |  |
 | ------- |
@@ -460,6 +463,7 @@ Solutions will be added regularly as I continue my DSA preparation.
 | [3691-maximum-total-subarray-value-ii](https://github.com/Abhishek7439/Complete-DSA-Preparation/tree/master/3691-maximum-total-subarray-value-ii) |
 | [3789-minimum-cost-to-acquire-required-items](https://github.com/Abhishek7439/Complete-DSA-Preparation/tree/master/3789-minimum-cost-to-acquire-required-items) |
 | [3946-maximum-number-of-items-from-sale-i](https://github.com/Abhishek7439/Complete-DSA-Preparation/tree/master/3946-maximum-number-of-items-from-sale-i) |
+| [3947-maximum-number-of-items-from-sale-ii](https://github.com/Abhishek7439/Complete-DSA-Preparation/tree/master/3947-maximum-number-of-items-from-sale-ii) |
 ## Stack
 |  |
 | ------- |
