@@ -117,6 +117,7 @@ Solutions will be added regularly as I continue my DSA preparation.
 | [2161-partition-array-according-to-given-pivot](https://github.com/Abhishek7439/Complete-DSA-Preparation/tree/master/2161-partition-array-according-to-given-pivot) |
 | [2196-create-binary-tree-from-descriptions](https://github.com/Abhishek7439/Complete-DSA-Preparation/tree/master/2196-create-binary-tree-from-descriptions) |
 | [2256-minimum-average-difference](https://github.com/Abhishek7439/Complete-DSA-Preparation/tree/master/2256-minimum-average-difference) |
+| [2301-match-substring-after-replacement](https://github.com/Abhishek7439/Complete-DSA-Preparation/tree/master/2301-match-substring-after-replacement) |
 | [2452-words-within-two-edits-of-dictionary](https://github.com/Abhishek7439/Complete-DSA-Preparation/tree/master/2452-words-within-two-edits-of-dictionary) |
 | [2540-minimum-common-value](https://github.com/Abhishek7439/Complete-DSA-Preparation/tree/master/2540-minimum-common-value) |
 | [2553-separate-the-digits-in-an-array](https://github.com/Abhishek7439/Complete-DSA-Preparation/tree/master/2553-separate-the-digits-in-an-array) |
@@ -214,6 +215,7 @@ Solutions will be added regularly as I continue my DSA preparation.
 | [2086-minimum-number-of-food-buckets-to-feed-the-hamsters](https://github.com/Abhishek7439/Complete-DSA-Preparation/tree/master/2086-minimum-number-of-food-buckets-to-feed-the-hamsters) |
 | [2124-check-if-all-as-appears-before-all-bs](https://github.com/Abhishek7439/Complete-DSA-Preparation/tree/master/2124-check-if-all-as-appears-before-all-bs) |
 | [2243-calculate-digit-sum-of-a-string](https://github.com/Abhishek7439/Complete-DSA-Preparation/tree/master/2243-calculate-digit-sum-of-a-string) |
+| [2301-match-substring-after-replacement](https://github.com/Abhishek7439/Complete-DSA-Preparation/tree/master/2301-match-substring-after-replacement) |
 | [2409-count-days-spent-together](https://github.com/Abhishek7439/Complete-DSA-Preparation/tree/master/2409-count-days-spent-together) |
 | [2452-words-within-two-edits-of-dictionary](https://github.com/Abhishek7439/Complete-DSA-Preparation/tree/master/2452-words-within-two-edits-of-dictionary) |
 | [2833-furthest-point-from-origin](https://github.com/Abhishek7439/Complete-DSA-Preparation/tree/master/2833-furthest-point-from-origin) |
@@ -398,6 +400,7 @@ Solutions will be added regularly as I continue my DSA preparation.
 | [1357-apply-discount-every-n-orders](https://github.com/Abhishek7439/Complete-DSA-Preparation/tree/master/1357-apply-discount-every-n-orders) |
 | [1674-minimum-moves-to-make-array-complementary](https://github.com/Abhishek7439/Complete-DSA-Preparation/tree/master/1674-minimum-moves-to-make-array-complementary) |
 | [2196-create-binary-tree-from-descriptions](https://github.com/Abhishek7439/Complete-DSA-Preparation/tree/master/2196-create-binary-tree-from-descriptions) |
+| [2301-match-substring-after-replacement](https://github.com/Abhishek7439/Complete-DSA-Preparation/tree/master/2301-match-substring-after-replacement) |
 | [2540-minimum-common-value](https://github.com/Abhishek7439/Complete-DSA-Preparation/tree/master/2540-minimum-common-value) |
 | [2615-sum-of-distances](https://github.com/Abhishek7439/Complete-DSA-Preparation/tree/master/2615-sum-of-distances) |
 | [2657-find-the-prefix-common-array-of-two-arrays](https://github.com/Abhishek7439/Complete-DSA-Preparation/tree/master/2657-find-the-prefix-common-array-of-two-arrays) |
@@ -539,6 +542,7 @@ Solutions will be added regularly as I continue my DSA preparation.
 |  |
 | ------- |
 | [0796-rotate-string](https://github.com/Abhishek7439/Complete-DSA-Preparation/tree/master/0796-rotate-string) |
+| [2301-match-substring-after-replacement](https://github.com/Abhishek7439/Complete-DSA-Preparation/tree/master/2301-match-substring-after-replacement) |
 ## Number Theory
 |  |
 | ------- |
