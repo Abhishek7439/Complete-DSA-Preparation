@@ -155,6 +155,7 @@ Solutions will be added regularly as I continue my DSA preparation.
 | [3689-maximum-total-subarray-value-i](https://github.com/Abhishek7439/Complete-DSA-Preparation/tree/master/3689-maximum-total-subarray-value-i) |
 | [3691-maximum-total-subarray-value-ii](https://github.com/Abhishek7439/Complete-DSA-Preparation/tree/master/3691-maximum-total-subarray-value-ii) |
 | [3693-climbing-stairs-ii](https://github.com/Abhishek7439/Complete-DSA-Preparation/tree/master/3693-climbing-stairs-ii) |
+| [3732-maximum-product-of-three-elements-after-one-replacement](https://github.com/Abhishek7439/Complete-DSA-Preparation/tree/master/3732-maximum-product-of-three-elements-after-one-replacement) |
 | [3736-minimum-moves-to-equal-array-elements-iii](https://github.com/Abhishek7439/Complete-DSA-Preparation/tree/master/3736-minimum-moves-to-equal-array-elements-iii) |
 | [3742-maximum-path-score-in-a-grid](https://github.com/Abhishek7439/Complete-DSA-Preparation/tree/master/3742-maximum-path-score-in-a-grid) |
 | [3761-minimum-absolute-distance-between-mirror-pairs](https://github.com/Abhishek7439/Complete-DSA-Preparation/tree/master/3761-minimum-absolute-distance-between-mirror-pairs) |
@@ -198,6 +199,7 @@ Solutions will be added regularly as I continue my DSA preparation.
 | [3559-number-of-ways-to-assign-edge-weights-ii](https://github.com/Abhishek7439/Complete-DSA-Preparation/tree/master/3559-number-of-ways-to-assign-edge-weights-ii) |
 | [3629-minimum-jumps-to-reach-end-via-prime-teleportation](https://github.com/Abhishek7439/Complete-DSA-Preparation/tree/master/3629-minimum-jumps-to-reach-end-via-prime-teleportation) |
 | [3700-number-of-zigzag-arrays-ii](https://github.com/Abhishek7439/Complete-DSA-Preparation/tree/master/3700-number-of-zigzag-arrays-ii) |
+| [3732-maximum-product-of-three-elements-after-one-replacement](https://github.com/Abhishek7439/Complete-DSA-Preparation/tree/master/3732-maximum-product-of-three-elements-after-one-replacement) |
 | [3736-minimum-moves-to-equal-array-elements-iii](https://github.com/Abhishek7439/Complete-DSA-Preparation/tree/master/3736-minimum-moves-to-equal-array-elements-iii) |
 | [3751-total-waviness-of-numbers-in-range-i](https://github.com/Abhishek7439/Complete-DSA-Preparation/tree/master/3751-total-waviness-of-numbers-in-range-i) |
 | [3753-total-waviness-of-numbers-in-range-ii](https://github.com/Abhishek7439/Complete-DSA-Preparation/tree/master/3753-total-waviness-of-numbers-in-range-ii) |
@@ -383,6 +385,7 @@ Solutions will be added regularly as I continue my DSA preparation.
 | [3567-minimum-absolute-difference-in-sliding-submatrix](https://github.com/Abhishek7439/Complete-DSA-Preparation/tree/master/3567-minimum-absolute-difference-in-sliding-submatrix) |
 | [3633-earliest-finish-time-for-land-and-water-rides-i](https://github.com/Abhishek7439/Complete-DSA-Preparation/tree/master/3633-earliest-finish-time-for-land-and-water-rides-i) |
 | [3635-earliest-finish-time-for-land-and-water-rides-ii](https://github.com/Abhishek7439/Complete-DSA-Preparation/tree/master/3635-earliest-finish-time-for-land-and-water-rides-ii) |
+| [3732-maximum-product-of-three-elements-after-one-replacement](https://github.com/Abhishek7439/Complete-DSA-Preparation/tree/master/3732-maximum-product-of-three-elements-after-one-replacement) |
 | [3842-toggle-light-bulbs](https://github.com/Abhishek7439/Complete-DSA-Preparation/tree/master/3842-toggle-light-bulbs) |
 | [3947-maximum-number-of-items-from-sale-ii](https://github.com/Abhishek7439/Complete-DSA-Preparation/tree/master/3947-maximum-number-of-items-from-sale-ii) |
 ## Linked List
@@ -496,6 +499,7 @@ Solutions will be added regularly as I continue my DSA preparation.
 | [3635-earliest-finish-time-for-land-and-water-rides-ii](https://github.com/Abhishek7439/Complete-DSA-Preparation/tree/master/3635-earliest-finish-time-for-land-and-water-rides-ii) |
 | [3689-maximum-total-subarray-value-i](https://github.com/Abhishek7439/Complete-DSA-Preparation/tree/master/3689-maximum-total-subarray-value-i) |
 | [3691-maximum-total-subarray-value-ii](https://github.com/Abhishek7439/Complete-DSA-Preparation/tree/master/3691-maximum-total-subarray-value-ii) |
+| [3732-maximum-product-of-three-elements-after-one-replacement](https://github.com/Abhishek7439/Complete-DSA-Preparation/tree/master/3732-maximum-product-of-three-elements-after-one-replacement) |
 | [3789-minimum-cost-to-acquire-required-items](https://github.com/Abhishek7439/Complete-DSA-Preparation/tree/master/3789-minimum-cost-to-acquire-required-items) |
 | [3946-maximum-number-of-items-from-sale-i](https://github.com/Abhishek7439/Complete-DSA-Preparation/tree/master/3946-maximum-number-of-items-from-sale-i) |
 | [3947-maximum-number-of-items-from-sale-ii](https://github.com/Abhishek7439/Complete-DSA-Preparation/tree/master/3947-maximum-number-of-items-from-sale-ii) |
