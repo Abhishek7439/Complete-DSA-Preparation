@@ -1,0 +1,19 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="770" height="153" viewBox="0 0 770 153" role="img" aria-labelledby="title desc">
+  <title id="title">Solve it again from memory</title>
+  <desc id="desc">HOW TO USE</desc>
+  <defs>
+    <clipPath id="frame">
+      <rect width="770" height="153" rx="22" />
+    </clipPath>
+  </defs>
+  <g font-family="-apple-system,BlinkMacSystemFont,'Segoe UI',Arial,sans-serif" clip-path="url(#frame)">
+    <rect x="0" y="0" width="770" height="153" rx="0" fill="#62D1B9" />
+    <text x="34" y="39" fill="#21594D" font-size="18" font-weight="720" text-anchor="start" letter-spacing="2.3">04  ·  HOW TO USE</text>
+    <rect x="34" y="55" width="52" height="5" rx="2.5" fill="#CB5B33" />
+    <text x="34" y="116" fill="#113931" font-size="36" font-weight="780" text-anchor="start" letter-spacing="-1">Solve it again from memory</text>
+    <circle cx="620" cy="106" r="7" fill="#6B64D6" />
+    <g opacity=".15" transform="translate(20 0)">
+      <text x="665" y="116" fill="#113931" font-size="75" font-weight="825" text-anchor="middle">04</text>
+    </g>
+  </g>
+</svg>

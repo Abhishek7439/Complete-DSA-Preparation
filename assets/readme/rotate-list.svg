@@ -1,0 +1,66 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="360" viewBox="0 0 1200 360" role="img" aria-labelledby="title desc">
+  <title id="title">Rotate a list</title>
+  <desc id="desc">Rotate 1, 2, 3, 4, 5 right by two positions to obtain 4, 5, 1, 2, 3. Cut the link from 3 to 4.</desc>
+  <defs>
+    <clipPath id="frame">
+      <rect width="1200" height="360" rx="25" />
+    </clipPath>
+  </defs>
+  <g font-family="-apple-system,BlinkMacSystemFont,'Segoe UI',Arial,sans-serif" clip-path="url(#frame)">
+    <rect x="0" y="0" width="1200" height="360" rx="0" fill="#F1F0EC" />
+    <g id="question" transform="translate(54 34)">
+      <text x="0" y="18" fill="#5953AC" font-size="18" font-weight="720" text-anchor="start" letter-spacing="2.3">0061   /   LINKED LIST</text>
+      <path d="M0 41H472" fill="none" stroke="#E2DFF6" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" opacity=".26" />
+      <text x="-1" y="110" fill="#121C30" font-size="51" font-weight="785" text-anchor="start" letter-spacing="-1.5">Rotate a list</text>
+      <text x="0" y="157" fill="#121C30" font-size="25" font-weight="505" text-anchor="start">Move the last two nodes</text>
+      <text x="0" y="191" fill="#121C30" font-size="25" font-weight="505" text-anchor="start">to the front. Where do you cut?</text>
+      <g transform="translate(0 224)">
+        <rect x="0" y="0" width="82" height="37" rx="18.5" fill="#121C30" />
+        <text x="41.0" y="25" fill="#F8F4EA" font-size="18" font-weight="700" text-anchor="middle" font-family="ui-monospace,'SFMono-Regular',Consolas,monospace">Java</text>
+      </g>
+      <g transform="translate(95 224)">
+        <rect x="0" y="0" width="104" height="37" rx="18.5" fill="#E2DFF6" />
+        <text x="52.0" y="25" fill="#121C30" font-size="18" font-weight="700" text-anchor="middle" font-family="ui-monospace,'SFMono-Regular',Consolas,monospace">Medium</text>
+      </g>
+      <g transform="translate(212 224)">
+        <rect x="0" y="0" width="82" height="37" rx="18.5" fill="#E2DFF6" />
+        <text x="41.0" y="25" fill="#121C30" font-size="18" font-weight="700" text-anchor="middle" font-family="ui-monospace,'SFMono-Regular',Consolas,monospace">O(n)</text>
+      </g>
+      <path d="M0 289H475" fill="none" stroke="#121C30" stroke-width="1" stroke-linecap="round" stroke-linejoin="round" opacity=".16" />
+    </g>
+    <g id="worked-example" transform="translate(583 30)">
+      <rect x="0" y="0" width="565" height="300" rx="20" fill="#121C30" />
+      <text x="36" y="42" fill="#C1CBE0" font-size="17" font-weight="720" text-anchor="start" letter-spacing="2.3">ROTATE RIGHT BY TWO</text>
+      <path d="M116 100h32m-7 -6l7 6-7 6" fill="none" stroke="#93A9C4" stroke-width="3" stroke-linecap="round" stroke-linejoin="round" />
+      <circle cx="85" cy="100" r="25" fill="#F8F4EA" />
+      <text x="85" y="109" fill="#121C30" font-size="26" font-weight="760" text-anchor="middle" font-family="ui-monospace,'SFMono-Regular',Consolas,monospace">1</text>
+      <path d="M211 100h32m-7 -6l7 6-7 6" fill="none" stroke="#93A9C4" stroke-width="3" stroke-linecap="round" stroke-linejoin="round" />
+      <circle cx="180" cy="100" r="25" fill="#F8F4EA" />
+      <text x="180" y="109" fill="#121C30" font-size="26" font-weight="760" text-anchor="middle" font-family="ui-monospace,'SFMono-Regular',Consolas,monospace">2</text>
+      <path d="M306 100h32m-7 -6l7 6-7 6" fill="none" stroke="#93A9C4" stroke-width="3" stroke-linecap="round" stroke-linejoin="round" />
+      <circle cx="275" cy="100" r="25" fill="#F8F4EA" />
+      <text x="275" y="109" fill="#121C30" font-size="26" font-weight="760" text-anchor="middle" font-family="ui-monospace,'SFMono-Regular',Consolas,monospace">3</text>
+      <path d="M401 100h32m-7 -6l7 6-7 6" fill="none" stroke="#93A9C4" stroke-width="3" stroke-linecap="round" stroke-linejoin="round" />
+      <circle cx="370" cy="100" r="25" fill="#FFBE49" />
+      <text x="370" y="109" fill="#121C30" font-size="26" font-weight="760" text-anchor="middle" font-family="ui-monospace,'SFMono-Regular',Consolas,monospace">4</text>
+      <circle cx="465" cy="100" r="25" fill="#FFBE49" />
+      <text x="465" y="109" fill="#121C30" font-size="26" font-weight="760" text-anchor="middle" font-family="ui-monospace,'SFMono-Regular',Consolas,monospace">5</text>
+      <path d="M367 142H524V166H41V203" fill="none" stroke="#62D1B9" stroke-width="3" stroke-linecap="round" stroke-linejoin="round" />
+      <path d="M34 196L41 203 48 196" fill="none" stroke="#62D1B9" stroke-width="3" stroke-linecap="round" stroke-linejoin="round" />
+      <path d="M116 236h32m-7 -6l7 6-7 6" fill="none" stroke="#93A9C4" stroke-width="3" stroke-linecap="round" stroke-linejoin="round" />
+      <circle cx="85" cy="236" r="25" fill="#FFBE49" />
+      <text x="85" y="245" fill="#121C30" font-size="26" font-weight="760" text-anchor="middle" font-family="ui-monospace,'SFMono-Regular',Consolas,monospace">4</text>
+      <path d="M211 236h32m-7 -6l7 6-7 6" fill="none" stroke="#93A9C4" stroke-width="3" stroke-linecap="round" stroke-linejoin="round" />
+      <circle cx="180" cy="236" r="25" fill="#FFBE49" />
+      <text x="180" y="245" fill="#121C30" font-size="26" font-weight="760" text-anchor="middle" font-family="ui-monospace,'SFMono-Regular',Consolas,monospace">5</text>
+      <path d="M306 236h32m-7 -6l7 6-7 6" fill="none" stroke="#93A9C4" stroke-width="3" stroke-linecap="round" stroke-linejoin="round" />
+      <circle cx="275" cy="236" r="25" fill="#F8F4EA" />
+      <text x="275" y="245" fill="#121C30" font-size="26" font-weight="760" text-anchor="middle" font-family="ui-monospace,'SFMono-Regular',Consolas,monospace">1</text>
+      <path d="M401 236h32m-7 -6l7 6-7 6" fill="none" stroke="#93A9C4" stroke-width="3" stroke-linecap="round" stroke-linejoin="round" />
+      <circle cx="370" cy="236" r="25" fill="#F8F4EA" />
+      <text x="370" y="245" fill="#121C30" font-size="26" font-weight="760" text-anchor="middle" font-family="ui-monospace,'SFMono-Regular',Consolas,monospace">2</text>
+      <circle cx="465" cy="236" r="25" fill="#F8F4EA" />
+      <text x="465" y="245" fill="#121C30" font-size="26" font-weight="760" text-anchor="middle" font-family="ui-monospace,'SFMono-Regular',Consolas,monospace">3</text>
+    </g>
+  </g>
+</svg>

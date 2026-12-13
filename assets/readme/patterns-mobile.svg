@@ -1,0 +1,19 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="770" height="153" viewBox="0 0 770 153" role="img" aria-labelledby="title desc">
+  <title id="title">Recognize 14 core patterns</title>
+  <desc id="desc">PATTERN GUIDE</desc>
+  <defs>
+    <clipPath id="frame">
+      <rect width="770" height="153" rx="22" />
+    </clipPath>
+  </defs>
+  <g font-family="-apple-system,BlinkMacSystemFont,'Segoe UI',Arial,sans-serif" clip-path="url(#frame)">
+    <rect x="0" y="0" width="770" height="153" rx="0" fill="#121C30" />
+    <text x="34" y="39" fill="#B6C2D5" font-size="18" font-weight="720" text-anchor="start" letter-spacing="2.3">02  ·  PATTERN GUIDE</text>
+    <rect x="34" y="55" width="52" height="5" rx="2.5" fill="#62D1B9" />
+    <text x="34" y="116" fill="#F8F4EA" font-size="36" font-weight="780" text-anchor="start" letter-spacing="-1">Recognize 14 core patterns</text>
+    <circle cx="620" cy="106" r="7" fill="#FFBE49" />
+    <g opacity=".15" transform="translate(20 0)">
+      <text x="665" y="116" fill="#F8F4EA" font-size="75" font-weight="825" text-anchor="middle">02</text>
+    </g>
+  </g>
+</svg>

@@ -1,0 +1,56 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="360" viewBox="0 0 1200 360" role="img" aria-labelledby="title desc">
+  <title id="title">Find the minimum</title>
+  <desc id="desc">In [3, 4, 5, 1, 2], five exceeds the last value, two. Keep [1, 2]. The minimum is one.</desc>
+  <defs>
+    <clipPath id="frame">
+      <rect width="1200" height="360" rx="25" />
+    </clipPath>
+  </defs>
+  <g font-family="-apple-system,BlinkMacSystemFont,'Segoe UI',Arial,sans-serif" clip-path="url(#frame)">
+    <rect x="0" y="0" width="1200" height="360" rx="0" fill="#F6F5ED" />
+    <g id="question" transform="translate(54 34)">
+      <text x="0" y="18" fill="#335A4A" font-size="18" font-weight="720" text-anchor="start" letter-spacing="2.3">0153   /   BINARY SEARCH</text>
+      <path d="M0 41H472" fill="none" stroke="#E0E6DB" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" opacity=".26" />
+      <text x="-1" y="110" fill="#121C30" font-size="47" font-weight="785" text-anchor="start" letter-spacing="-1.5">Find the minimum</text>
+      <text x="0" y="157" fill="#121C30" font-size="25" font-weight="505" text-anchor="start">The middle value is 5.</text>
+      <text x="0" y="191" fill="#121C30" font-size="25" font-weight="505" text-anchor="start">Which half can you drop?</text>
+      <g transform="translate(0 224)">
+        <rect x="0" y="0" width="82" height="37" rx="18.5" fill="#121C30" />
+        <text x="41.0" y="25" fill="#F8F4EA" font-size="18" font-weight="700" text-anchor="middle" font-family="ui-monospace,'SFMono-Regular',Consolas,monospace">Java</text>
+      </g>
+      <g transform="translate(95 224)">
+        <rect x="0" y="0" width="104" height="37" rx="18.5" fill="#E0E6DB" />
+        <text x="52.0" y="25" fill="#121C30" font-size="18" font-weight="700" text-anchor="middle" font-family="ui-monospace,'SFMono-Regular',Consolas,monospace">Medium</text>
+      </g>
+      <g transform="translate(212 224)">
+        <rect x="0" y="0" width="126" height="37" rx="18.5" fill="#E0E6DB" />
+        <text x="63.0" y="25" fill="#121C30" font-size="18" font-weight="700" text-anchor="middle" font-family="ui-monospace,'SFMono-Regular',Consolas,monospace">O(log n)</text>
+      </g>
+      <path d="M0 289H475" fill="none" stroke="#121C30" stroke-width="1" stroke-linecap="round" stroke-linejoin="round" opacity=".16" />
+    </g>
+    <g id="worked-example" transform="translate(583 30)">
+      <rect x="0" y="0" width="565" height="300" rx="20" fill="#FFFFFF" stroke="#E0DED6" stroke-width="2" />
+      <text x="28" y="39" fill="#4C655B" font-size="17" font-weight="720" text-anchor="start" letter-spacing="2.3">SEARCH INTERVAL</text>
+      <text x="535" y="39" fill="#42665A" font-size="19" font-weight="750" text-anchor="end" font-family="ui-monospace,'SFMono-Regular',Consolas,monospace">153</text>
+      <rect x="29" y="64" width="56" height="56" rx="8" fill="#E9EEE9" />
+      <text x="57.0" y="102.64" fill="#56655F" font-size="30" font-weight="700" text-anchor="middle" font-family="ui-monospace,'SFMono-Regular',Consolas,monospace">3</text>
+      <rect x="95" y="64" width="56" height="56" rx="8" fill="#E9EEE9" />
+      <text x="123.0" y="102.64" fill="#56655F" font-size="30" font-weight="700" text-anchor="middle" font-family="ui-monospace,'SFMono-Regular',Consolas,monospace">4</text>
+      <rect x="161" y="64" width="56" height="56" rx="8" fill="#E9EEE9" />
+      <text x="189.0" y="102.64" fill="#56655F" font-size="30" font-weight="700" text-anchor="middle" font-family="ui-monospace,'SFMono-Regular',Consolas,monospace">5</text>
+      <rect x="227" y="64" width="56" height="56" rx="8" fill="#194F43" />
+      <text x="255.0" y="102.64" fill="#F8F4EA" font-size="30" font-weight="700" text-anchor="middle" font-family="ui-monospace,'SFMono-Regular',Consolas,monospace">1</text>
+      <rect x="293" y="64" width="56" height="56" rx="8" fill="#194F43" />
+      <text x="321.0" y="102.64" fill="#F8F4EA" font-size="30" font-weight="700" text-anchor="middle" font-family="ui-monospace,'SFMono-Regular',Consolas,monospace">2</text>
+      <text x="520" y="103" fill="#1C5144" font-size="27" font-weight="740" text-anchor="end" font-family="ui-monospace,'SFMono-Regular',Consolas,monospace">5 &gt; 2</text>
+      <rect x="29" y="151" width="56" height="56" rx="8" fill="#194F43" />
+      <text x="57.0" y="189.64" fill="#F8F4EA" font-size="30" font-weight="700" text-anchor="middle" font-family="ui-monospace,'SFMono-Regular',Consolas,monospace">1</text>
+      <rect x="95" y="151" width="56" height="56" rx="8" fill="#E9EEE9" />
+      <text x="123.0" y="189.64" fill="#56655F" font-size="30" font-weight="700" text-anchor="middle" font-family="ui-monospace,'SFMono-Regular',Consolas,monospace">2</text>
+      <text x="520" y="190" fill="#1C5144" font-size="27" font-weight="740" text-anchor="end" font-family="ui-monospace,'SFMono-Regular',Consolas,monospace">1 &lt; 2</text>
+      <rect x="28" y="237" width="508" height="41" rx="9" fill="#FFF1CB" />
+      <text x="47" y="265" fill="#614609" font-size="21" font-weight="680" text-anchor="start">Minimum</text>
+      <text x="510" y="266" fill="#121C30" font-size="24" font-weight="780" text-anchor="end" font-family="ui-monospace,'SFMono-Regular',Consolas,monospace">1</text>
+    </g>
+  </g>
+</svg>

@@ -1,0 +1,103 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="775" height="943" viewBox="0 0 775 943" role="img" aria-labelledby="title desc">
+  <title id="title">Which clue matters first?</title>
+  <desc id="desc">Six questions connect inputs to hash sets, binary search, linked lists, graph search, sliding windows, and dynamic programming.</desc>
+  <defs>
+    <clipPath id="frame">
+      <rect width="775" height="943" rx="28" />
+    </clipPath>
+    <pattern id="paper" width="40" height="40" patternUnits="userSpaceOnUse">
+      <path d="M40 0H0V40" fill="none" stroke="#172339" stroke-opacity=".052" />
+    </pattern>
+  </defs>
+  <g font-family="-apple-system,BlinkMacSystemFont,'Segoe UI',Arial,sans-serif" clip-path="url(#frame)">
+    <rect x="0" y="0" width="775" height="943" rx="0" fill="#F5F1E9" />
+    <rect x="0" y="0" width="775" height="943" rx="0" fill="url(#paper)" />
+    <text x="44" y="57" fill="#506078" font-size="20" font-weight="720" text-anchor="start" letter-spacing="2.3">PATTERN RECOGNITION</text>
+    <rect x="44" y="77" width="54" height="6" rx="3" fill="#D98712" />
+    <text x="44" y="137" fill="#121C30" font-size="44" font-weight="785" text-anchor="start" letter-spacing="-1.3">Which clue matters first?</text>
+    <g transform="translate(35 192) rotate(-2 170.0 103.0)">
+      <rect x="7" y="9" width="340" height="206" rx="19" fill="#616370" opacity=".23" />
+      <rect x="0" y="0" width="340" height="206" rx="19" fill="#121C30" />
+      <text x="23" y="39" fill="#62D1B9" font-size="18" font-weight="780" text-anchor="start" letter-spacing="1.1">HASH SET</text>
+      <text x="23" y="80" fill="#F8F4EA" font-size="29" font-weight="750" text-anchor="start">Which bulbs</text>
+      <text x="23" y="112" fill="#F8F4EA" font-size="29" font-weight="750" text-anchor="start">are still on?</text>
+      <rect x="23" y="135" width="295" height="48" rx="10" fill="#22324B" />
+      <text x="40" y="167" fill="#62D1B9" font-size="25" font-weight="700" text-anchor="start" font-family="ui-monospace,'SFMono-Regular',Consolas,monospace">{ 3, 5 }</text>
+      <path d="M176 159h36m-7 -6l7 6-7 6" fill="none" stroke="#FFBE49" stroke-width="3" stroke-linecap="round" stroke-linejoin="round" />
+      <text x="234" y="167" fill="#F8F4EA" font-size="21" font-weight="700" text-anchor="start" font-family="ui-monospace,'SFMono-Regular',Consolas,monospace">{ 5 }</text>
+    </g>
+    <g transform="translate(400 192) rotate(2 170.0 103.0)">
+      <rect x="7" y="9" width="340" height="206" rx="19" fill="#616370" opacity=".23" />
+      <rect x="0" y="0" width="340" height="206" rx="19" fill="#E6E2FF" />
+      <text x="23" y="39" fill="#514BA6" font-size="18" font-weight="780" text-anchor="start" letter-spacing="1.1">BINARY SEARCH</text>
+      <text x="23" y="80" fill="#252245" font-size="29" font-weight="750" text-anchor="start">Where does the</text>
+      <text x="23" y="112" fill="#252245" font-size="29" font-weight="750" text-anchor="start">array wrap?</text>
+      <rect x="25" y="128" width="46" height="46" rx="8" fill="#CFCAF8" />
+      <text x="48.0" y="159.74" fill="#413B83" font-size="24" font-weight="700" text-anchor="middle" font-family="ui-monospace,'SFMono-Regular',Consolas,monospace">3</text>
+      <rect x="83" y="128" width="46" height="46" rx="8" fill="#CFCAF8" />
+      <text x="106.0" y="159.74" fill="#413B83" font-size="24" font-weight="700" text-anchor="middle" font-family="ui-monospace,'SFMono-Regular',Consolas,monospace">4</text>
+      <rect x="141" y="128" width="46" height="46" rx="8" fill="#CFCAF8" />
+      <text x="164.0" y="159.74" fill="#413B83" font-size="24" font-weight="700" text-anchor="middle" font-family="ui-monospace,'SFMono-Regular',Consolas,monospace">5</text>
+      <rect x="199" y="128" width="46" height="46" rx="8" fill="#6B64D6" />
+      <text x="222.0" y="159.74" fill="#F8F4EA" font-size="24" font-weight="700" text-anchor="middle" font-family="ui-monospace,'SFMono-Regular',Consolas,monospace">1</text>
+      <rect x="257" y="128" width="46" height="46" rx="8" fill="#CFCAF8" />
+      <text x="280.0" y="159.74" fill="#413B83" font-size="24" font-weight="700" text-anchor="middle" font-family="ui-monospace,'SFMono-Regular',Consolas,monospace">2</text>
+      <path d="M198 185h48" fill="none" stroke="#6B64D6" stroke-width="4" stroke-linecap="round" stroke-linejoin="round" />
+    </g>
+    <g transform="translate(35 437) rotate(2 170.0 103.0)">
+      <rect x="7" y="9" width="340" height="206" rx="19" fill="#616370" opacity=".23" />
+      <rect x="0" y="0" width="340" height="206" rx="19" fill="#FFD16C" />
+      <text x="23" y="39" fill="#784608" font-size="18" font-weight="780" text-anchor="start" letter-spacing="1.1">LINKED LIST</text>
+      <text x="23" y="80" fill="#2D2519" font-size="29" font-weight="750" text-anchor="start">Where should</text>
+      <text x="23" y="112" fill="#2D2519" font-size="29" font-weight="750" text-anchor="start">the list split?</text>
+      <path d="M75 156h25m-7 -6l7 6-7 6" fill="none" stroke="#644414" stroke-width="3" stroke-linecap="round" stroke-linejoin="round" />
+      <circle cx="48" cy="156" r="22" fill="#F8F4EA" />
+      <text x="48" y="164" fill="#121C30" font-size="23" font-weight="760" text-anchor="middle">4</text>
+      <path d="M154 156h25m-7 -6l7 6-7 6" fill="none" stroke="#644414" stroke-width="3" stroke-linecap="round" stroke-linejoin="round" />
+      <circle cx="127" cy="156" r="22" fill="#121C30" />
+      <text x="127" y="164" fill="#F8F4EA" font-size="23" font-weight="760" text-anchor="middle">5</text>
+      <path d="M233 156h25m-7 -6l7 6-7 6" fill="none" stroke="#644414" stroke-width="3" stroke-linecap="round" stroke-linejoin="round" />
+      <circle cx="206" cy="156" r="22" fill="#F8F4EA" />
+      <text x="206" y="164" fill="#121C30" font-size="23" font-weight="760" text-anchor="middle">1</text>
+      <circle cx="285" cy="156" r="22" fill="#121C30" />
+      <text x="285" y="164" fill="#F8F4EA" font-size="23" font-weight="760" text-anchor="middle">2</text>
+    </g>
+    <g transform="translate(400 437) rotate(-2 170.0 103.0)">
+      <rect x="7" y="9" width="340" height="206" rx="19" fill="#616370" opacity=".23" />
+      <rect x="0" y="0" width="340" height="206" rx="19" fill="#FFFEF9" />
+      <text x="23" y="39" fill="#146D61" font-size="18" font-weight="780" text-anchor="start" letter-spacing="1.1">GRAPH SEARCH</text>
+      <text x="23" y="80" fill="#121C30" font-size="29" font-weight="750" text-anchor="start">Can a jump</text>
+      <text x="23" y="112" fill="#121C30" font-size="29" font-weight="750" text-anchor="start">reach zero?</text>
+      <path d="M57 164L127 141 219 172 289 139" fill="none" stroke="#227769" stroke-width="4" stroke-linecap="round" stroke-linejoin="round" />
+      <circle cx="57" cy="164" r="12" fill="#121C30" />
+      <circle cx="127" cy="141" r="12" fill="#62D1B9" />
+      <circle cx="219" cy="172" r="13" fill="#FFBE49" />
+      <circle cx="289" cy="139" r="12" fill="#121C30" />
+    </g>
+    <g transform="translate(35 682) rotate(-2 170.0 103.0)">
+      <rect x="7" y="9" width="340" height="206" rx="19" fill="#616370" opacity=".23" />
+      <rect x="0" y="0" width="340" height="206" rx="19" fill="#FF9A7F" />
+      <text x="23" y="39" fill="#6A2A19" font-size="18" font-weight="780" text-anchor="start" letter-spacing="1.1">SLIDING WINDOW</text>
+      <text x="23" y="80" fill="#2D1D19" font-size="29" font-weight="750" text-anchor="start">Which requests</text>
+      <text x="23" y="112" fill="#2D1D19" font-size="29" font-weight="750" text-anchor="start">just expired?</text>
+      <path d="M25 164H310" fill="none" stroke="#713626" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" opacity=".48" />
+      <rect x="30" y="139" width="25" height="25" rx="5" fill="#121C30" />
+      <rect x="72" y="125" width="25" height="39" rx="5" fill="#F8F4EA" />
+      <rect x="114" y="146" width="25" height="18" rx="5" fill="#121C30" />
+      <rect x="156" y="130" width="25" height="34" rx="5" fill="#F8F4EA" />
+      <rect x="198" y="119" width="25" height="45" rx="5" fill="#121C30" />
+      <rect x="240" y="136" width="25" height="28" rx="5" fill="#121C30" />
+      <rect x="282" y="127" width="25" height="37" rx="5" fill="#FFBE49" />
+      <path d="M111 180h108" fill="none" stroke="#121C30" stroke-width="4" stroke-linecap="round" stroke-linejoin="round" />
+    </g>
+    <g transform="translate(400 682) rotate(2 170.0 103.0)">
+      <rect x="7" y="9" width="340" height="206" rx="19" fill="#616370" opacity=".23" />
+      <rect x="0" y="0" width="340" height="206" rx="19" fill="#DDF4E9" />
+      <text x="23" y="39" fill="#215F50" font-size="17" font-weight="780" text-anchor="start" letter-spacing="1.1">DYNAMIC PROGRAMMING</text>
+      <text x="23" y="80" fill="#153C34" font-size="29" font-weight="750" text-anchor="start">Can a negative</text>
+      <text x="23" y="112" fill="#153C34" font-size="29" font-weight="750" text-anchor="start">product win?</text>
+      <rect x="22" y="130" width="294" height="50" rx="10" fill="#BFE5D7" />
+      <text x="169" y="163" fill="#174E44" font-size="25" font-weight="750" text-anchor="middle" font-family="ui-monospace,'SFMono-Regular',Consolas,monospace">min, max  ×  −2</text>
+    </g>
+  </g>
+</svg>

@@ -1,0 +1,66 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="620" height="704" viewBox="0 0 620 704" role="img" aria-labelledby="title desc">
+  <title id="title">Complete DSA Preparation</title>
+  <desc id="desc">LeetCode interview practice with Java and Python. Binary search, linked lists, and breadth-first search appear on three study cards.</desc>
+  <defs>
+    <clipPath id="frame">
+      <rect width="620" height="704" rx="30" />
+    </clipPath>
+    <pattern id="paper" width="40" height="40" patternUnits="userSpaceOnUse">
+      <path d="M40 0H0V40" fill="none" stroke="#F8F4EA" stroke-opacity=".052" />
+    </pattern>
+  </defs>
+  <g font-family="-apple-system,BlinkMacSystemFont,'Segoe UI',Arial,sans-serif" clip-path="url(#frame)">
+    <rect x="0" y="0" width="620" height="704" rx="0" fill="#121C30" />
+    <rect x="0" y="0" width="620" height="704" rx="0" fill="url(#paper)" />
+    <circle cx="570" cy="476" r="170" fill="#FFBE49" opacity=".095" />
+    <text x="38" y="51" fill="#C0CEE1" font-size="19" font-weight="720" text-anchor="start" letter-spacing="2.3">LEETCODE  ·  INTERVIEW PRACTICE</text>
+    <rect x="38" y="70" width="65" height="6" rx="3" fill="#FFBE49" />
+    <text x="35" y="158" fill="#F8F4EA" font-size="72" font-weight="795" text-anchor="start" letter-spacing="-2.5">Complete DSA</text>
+    <text x="35" y="228" fill="#F8F4EA" font-size="72" font-weight="795" text-anchor="start" letter-spacing="-2.5">Preparation</text>
+    <rect x="38" y="248" width="298" height="13" rx="3" fill="#FFBE49" />
+    <text x="38" y="309" fill="#F8F4EA" font-size="26" font-weight="520" text-anchor="start">Spot the pattern. Explain the trade-off.</text>
+    <g transform="translate(-637 293) scale(1.03)">
+      <g transform="translate(795 39) rotate(5 149.0 93.0)">
+        <rect x="7" y="9" width="298" height="186" rx="19" fill="#081023" opacity=".23" />
+        <rect x="0" y="0" width="298" height="186" rx="19" fill="#F8F4EA" />
+        <rect x="22" y="21" width="58" height="7" rx="3" fill="#FFBE49" />
+        <text x="22" y="57" fill="#172339" font-size="18" font-weight="785" text-anchor="start" letter-spacing="1.1">BINARY SEARCH</text>
+        <rect x="21" y="73" width="255" height="88" rx="12" fill="#172339" />
+        <rect x="35" y="88" width="39" height="39" rx="8" fill="#263852" />
+        <text x="54.5" y="114.91" fill="#F8F4EA" font-size="21" font-weight="700" text-anchor="middle" font-family="ui-monospace,'SFMono-Regular',Consolas,monospace">4</text>
+        <rect x="82" y="88" width="39" height="39" rx="8" fill="#263852" />
+        <text x="101.5" y="114.91" fill="#F8F4EA" font-size="21" font-weight="700" text-anchor="middle" font-family="ui-monospace,'SFMono-Regular',Consolas,monospace">5</text>
+        <rect x="129" y="88" width="39" height="39" rx="8" fill="#263852" />
+        <text x="148.5" y="114.91" fill="#F8F4EA" font-size="21" font-weight="700" text-anchor="middle" font-family="ui-monospace,'SFMono-Regular',Consolas,monospace">6</text>
+        <rect x="176" y="88" width="39" height="39" rx="8" fill="#FFBE49" />
+        <text x="195.5" y="114.91" fill="#121C30" font-size="21" font-weight="700" text-anchor="middle" font-family="ui-monospace,'SFMono-Regular',Consolas,monospace">1</text>
+        <rect x="223" y="88" width="39" height="39" rx="8" fill="#263852" />
+        <text x="242.5" y="114.91" fill="#F8F4EA" font-size="21" font-weight="700" text-anchor="middle" font-family="ui-monospace,'SFMono-Regular',Consolas,monospace">2</text>
+        <path d="M179 141h35" fill="none" stroke="#FFBE49" stroke-width="4" stroke-linecap="round" stroke-linejoin="round" />
+      </g>
+      <g transform="translate(696 171) rotate(-6 149.5 79.5)">
+        <rect x="7" y="9" width="299" height="159" rx="19" fill="#081023" opacity=".23" />
+        <rect x="0" y="0" width="299" height="159" rx="19" fill="#62D1B9" />
+        <text x="23" y="40" fill="#123A36" font-size="18" font-weight="800" text-anchor="start" letter-spacing="1.2">LINKED LIST</text>
+        <circle cx="43" cy="97" r="23" fill="#F8F4EA" />
+        <text x="43" y="105" fill="#121C30" font-size="23" font-weight="750" text-anchor="middle">4</text>
+        <path d="M70 97h13m-7 -6l7 6-7 6" fill="none" stroke="#174B47" stroke-width="3" stroke-linecap="round" stroke-linejoin="round" />
+        <circle cx="110" cy="97" r="23" fill="#121C30" />
+        <text x="110" y="105" fill="#F8F4EA" font-size="23" font-weight="750" text-anchor="middle">5</text>
+        <path d="M137 97h13m-7 -6l7 6-7 6" fill="none" stroke="#174B47" stroke-width="3" stroke-linecap="round" stroke-linejoin="round" />
+        <circle cx="177" cy="97" r="23" fill="#FFBE49" />
+        <text x="177" y="105" fill="#121C30" font-size="23" font-weight="750" text-anchor="middle">1</text>
+      </g>
+      <g transform="translate(906 233) rotate(7 121.0 66.0)">
+        <rect x="7" y="9" width="242" height="132" rx="19" fill="#081023" opacity=".23" />
+        <rect x="0" y="0" width="242" height="132" rx="19" fill="#6B64D6" />
+        <text x="20" y="35" fill="#F8F4EA" font-size="15" font-weight="790" text-anchor="start" letter-spacing="1.2">BREADTH-FIRST SEARCH</text>
+        <path d="M40 88L113 66 193 91M113 66L123 110" fill="none" stroke="#DDD8FF" stroke-width="3" stroke-linecap="round" stroke-linejoin="round" />
+        <circle cx="40" cy="88" r="13" fill="#62D1B9" />
+        <circle cx="113" cy="66" r="13" fill="#FFBE49" />
+        <circle cx="193" cy="91" r="13" fill="#F8F4EA" />
+        <circle cx="123" cy="110" r="13" fill="#B0ABFF" />
+      </g>
+    </g>
+  </g>
+</svg>

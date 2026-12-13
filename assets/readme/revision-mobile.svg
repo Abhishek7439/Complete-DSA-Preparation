@@ -1,0 +1,33 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="800" height="360" viewBox="0 0 800 360" role="img" aria-labelledby="title desc">
+  <title id="title">Spaced revision</title>
+  <desc id="desc">Solve today. Come back after one, three, seven, and fourteen days. Retry, trace, adapt, then explain.</desc>
+  <defs>
+    <clipPath id="frame">
+      <rect width="800" height="360" rx="28" />
+    </clipPath>
+  </defs>
+  <g font-family="-apple-system,BlinkMacSystemFont,'Segoe UI',Arial,sans-serif" clip-path="url(#frame)">
+    <rect x="0" y="0" width="800" height="360" rx="0" fill="#EDEAF7" />
+    <text x="42" y="49" fill="#504780" font-size="18" font-weight="720" text-anchor="start" letter-spacing="2.3">SPACED REVISION</text>
+    <text x="42" y="102" fill="#172339" font-size="34" font-weight="785" text-anchor="start" letter-spacing="-1">How long can you go without a hint?</text>
+    <path d="M86 257C163.5 180 163.5 277 241 210" fill="none" stroke="#6B64D6" stroke-width="4" stroke-linecap="round" stroke-linejoin="round" stroke-dasharray="8 10" opacity=".45" />
+    <path d="M241 210C319.0 133 319.0 336 397 269" fill="none" stroke="#6B64D6" stroke-width="4" stroke-linecap="round" stroke-linejoin="round" stroke-dasharray="8 10" opacity=".45" />
+    <path d="M397 269C475.0 192 475.0 281 553 214" fill="none" stroke="#6B64D6" stroke-width="4" stroke-linecap="round" stroke-linejoin="round" stroke-dasharray="8 10" opacity=".45" />
+    <path d="M553 214C631.0 137 631.0 321 709 254" fill="none" stroke="#6B64D6" stroke-width="4" stroke-linecap="round" stroke-linejoin="round" stroke-dasharray="8 10" opacity=".45" />
+    <circle cx="86" cy="257" r="61" fill="#121C30" />
+    <text x="86" y="248" fill="#F8F4EA" font-size="17" font-weight="660" text-anchor="middle" letter-spacing="1">DAY 0</text>
+    <text x="86" y="278" fill="#F8F4EA" font-size="23" font-weight="780" text-anchor="middle">Solve</text>
+    <circle cx="241" cy="210" r="61" fill="#62D1B9" />
+    <text x="241" y="201" fill="#121C30" font-size="17" font-weight="660" text-anchor="middle" letter-spacing="1">DAY 1</text>
+    <text x="241" y="231" fill="#121C30" font-size="23" font-weight="780" text-anchor="middle">Retry</text>
+    <circle cx="397" cy="269" r="61" fill="#FFBE49" />
+    <text x="397" y="260" fill="#121C30" font-size="17" font-weight="660" text-anchor="middle" letter-spacing="1">DAY 3</text>
+    <text x="397" y="290" fill="#121C30" font-size="23" font-weight="780" text-anchor="middle">Trace</text>
+    <circle cx="553" cy="214" r="61" fill="#6B64D6" />
+    <text x="553" y="205" fill="#F8F4EA" font-size="17" font-weight="660" text-anchor="middle" letter-spacing="1">DAY 7</text>
+    <text x="553" y="235" fill="#F8F4EA" font-size="23" font-weight="780" text-anchor="middle">Adapt</text>
+    <circle cx="709" cy="254" r="61" fill="#FFFEF7" />
+    <text x="709" y="245" fill="#121C30" font-size="17" font-weight="660" text-anchor="middle" letter-spacing="1">DAY 14</text>
+    <text x="709" y="275" fill="#121C30" font-size="23" font-weight="780" text-anchor="middle">Explain</text>
+  </g>
+</svg>

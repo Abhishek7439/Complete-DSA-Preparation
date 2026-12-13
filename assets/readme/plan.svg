@@ -1,0 +1,19 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="153" viewBox="0 0 1200 153" role="img" aria-labelledby="title desc">
+  <title id="title">Eight weeks of practice</title>
+  <desc id="desc">STUDY PLAN</desc>
+  <defs>
+    <clipPath id="frame">
+      <rect width="1200" height="153" rx="22" />
+    </clipPath>
+  </defs>
+  <g font-family="-apple-system,BlinkMacSystemFont,'Segoe UI',Arial,sans-serif" clip-path="url(#frame)">
+    <rect x="0" y="0" width="1200" height="153" rx="0" fill="#FFD074" />
+    <text x="54" y="39" fill="#654515" font-size="17" font-weight="720" text-anchor="start" letter-spacing="2.3">03  ·  STUDY PLAN</text>
+    <rect x="54" y="55" width="52" height="5" rx="2.5" fill="#121C30" />
+    <text x="54" y="116" fill="#121C30" font-size="45" font-weight="780" text-anchor="start" letter-spacing="-1">Eight weeks of practice</text>
+    <circle cx="1050" cy="106" r="7" fill="#6B64D6" />
+    <g opacity=".15" transform="translate(20 0)">
+      <text x="1095" y="116" fill="#121C30" font-size="75" font-weight="825" text-anchor="middle">03</text>
+    </g>
+  </g>
+</svg>

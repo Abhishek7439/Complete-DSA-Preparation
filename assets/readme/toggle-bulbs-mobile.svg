@@ -1,0 +1,64 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="650" height="615" viewBox="0 0 650 615" role="img" aria-labelledby="title desc">
+  <title id="title">Toggle light bulbs</title>
+  <desc id="desc">The set of lit bulbs changes from {3} to {3, 5} to {5}. Toggling bulb three twice cancels out.</desc>
+  <defs>
+    <clipPath id="frame">
+      <rect width="650" height="615" rx="25" />
+    </clipPath>
+  </defs>
+  <g font-family="-apple-system,BlinkMacSystemFont,'Segoe UI',Arial,sans-serif" clip-path="url(#frame)">
+    <rect x="0" y="0" width="650" height="615" rx="0" fill="#FCF8F3" />
+    <g id="question" transform="translate(42 22)">
+      <text x="0" y="18" fill="#A44223" font-size="18" font-weight="720" text-anchor="start" letter-spacing="2.3">3842   /   HASH SET</text>
+      <path d="M0 41H472" fill="none" stroke="#F4DFD2" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" opacity=".26" />
+      <text x="-1" y="110" fill="#121C30" font-size="47" font-weight="785" text-anchor="start" letter-spacing="-1.5">Toggle light bulbs</text>
+      <text x="0" y="157" fill="#121C30" font-size="25" font-weight="505" text-anchor="start">Flip bulbs 3, 5, then 3 again.</text>
+      <text x="0" y="191" fill="#121C30" font-size="25" font-weight="505" text-anchor="start">Which ones are still on?</text>
+      <g transform="translate(0 224)">
+        <rect x="0" y="0" width="104" height="37" rx="18.5" fill="#121C30" />
+        <text x="52.0" y="25" fill="#F8F4EA" font-size="18" font-weight="700" text-anchor="middle" font-family="ui-monospace,'SFMono-Regular',Consolas,monospace">Python</text>
+      </g>
+      <g transform="translate(117 224)">
+        <rect x="0" y="0" width="82" height="37" rx="18.5" fill="#F4DFD2" />
+        <text x="41.0" y="25" fill="#121C30" font-size="18" font-weight="700" text-anchor="middle" font-family="ui-monospace,'SFMono-Regular',Consolas,monospace">Easy</text>
+      </g>
+      <g transform="translate(212 224)">
+        <rect x="0" y="0" width="71" height="37" rx="18.5" fill="#F4DFD2" />
+        <text x="35.5" y="25" fill="#121C30" font-size="18" font-weight="700" text-anchor="middle" font-family="ui-monospace,'SFMono-Regular',Consolas,monospace">Set</text>
+      </g>
+      <path d="M0 289H475" fill="none" stroke="#121C30" stroke-width="1" stroke-linecap="round" stroke-linejoin="round" opacity=".16" />
+    </g>
+    <g id="worked-example" transform="translate(35 301)">
+      <rect x="0" y="0" width="565" height="300" rx="18" fill="#FFFEFC" stroke="#E3DCD3" stroke-width="2" />
+      <text x="25" y="38" fill="#9B431C" font-size="17" font-weight="720" text-anchor="start" letter-spacing="2.3">TOGGLE SEQUENCE</text>
+      <rect x="32" y="61" width="146" height="211" rx="13" fill="#FAF4EA" />
+      <text x="105" y="97" fill="#121C30" font-size="23" font-weight="740" text-anchor="middle">Flip 3</text>
+      <g transform="translate(105 160)">
+        <path d="M-10 18V10C-31 -5 -17 -31 0 -31C17 -31 31 -5 10 10V18Z" fill="#FFBE49" stroke="#A86608" stroke-width="3" stroke-linecap="round" stroke-linejoin="round" fill-opacity=".9" />
+        <path d="M-8 24H8M-5 30H5" fill="none" stroke="#121C30" stroke-width="4" stroke-linecap="round" stroke-linejoin="round" />
+        <path d="M-5 -5L0 1L5 -5M0 1V14" fill="none" stroke="#A86608" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" />
+        <path d="M0 -40V-48M-27 -30L-33 -36M27 -30L33 -36M-32 -8H-40M32 -8H40" fill="none" stroke="#A86608" stroke-width="3" stroke-linecap="round" stroke-linejoin="round" />
+      </g>
+      <text x="105" y="246" fill="#121C30" font-size="23" font-weight="705" text-anchor="middle" font-family="ui-monospace,'SFMono-Regular',Consolas,monospace">{3}</text>
+      <path d="M184 170h20m-7 -6l7 6-7 6" fill="none" stroke="#AF6B25" stroke-width="3" stroke-linecap="round" stroke-linejoin="round" />
+      <rect x="210" y="61" width="146" height="211" rx="13" fill="#FAF4EA" />
+      <text x="283" y="97" fill="#121C30" font-size="23" font-weight="740" text-anchor="middle">Flip 5</text>
+      <g transform="translate(283 160)">
+        <path d="M-10 18V10C-31 -5 -17 -31 0 -31C17 -31 31 -5 10 10V18Z" fill="#FFBE49" stroke="#A86608" stroke-width="3" stroke-linecap="round" stroke-linejoin="round" fill-opacity=".9" />
+        <path d="M-8 24H8M-5 30H5" fill="none" stroke="#121C30" stroke-width="4" stroke-linecap="round" stroke-linejoin="round" />
+        <path d="M-5 -5L0 1L5 -5M0 1V14" fill="none" stroke="#A86608" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" />
+        <path d="M0 -40V-48M-27 -30L-33 -36M27 -30L33 -36M-32 -8H-40M32 -8H40" fill="none" stroke="#A86608" stroke-width="3" stroke-linecap="round" stroke-linejoin="round" />
+      </g>
+      <text x="283" y="246" fill="#121C30" font-size="23" font-weight="705" text-anchor="middle" font-family="ui-monospace,'SFMono-Regular',Consolas,monospace">{3, 5}</text>
+      <path d="M362 170h20m-7 -6l7 6-7 6" fill="none" stroke="#AF6B25" stroke-width="3" stroke-linecap="round" stroke-linejoin="round" />
+      <rect x="388" y="61" width="146" height="211" rx="13" fill="#FFF0C9" />
+      <text x="461" y="97" fill="#121C30" font-size="23" font-weight="740" text-anchor="middle">Flip 3</text>
+      <g transform="translate(461 160)">
+        <path d="M-10 18V10C-31 -5 -17 -31 0 -31C17 -31 31 -5 10 10V18Z" fill="#F5F7FA" stroke="#617083" stroke-width="3" stroke-linecap="round" stroke-linejoin="round" fill-opacity=".9" />
+        <path d="M-8 24H8M-5 30H5" fill="none" stroke="#121C30" stroke-width="4" stroke-linecap="round" stroke-linejoin="round" />
+        <path d="M-5 -5L0 1L5 -5M0 1V14" fill="none" stroke="#617083" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" />
+      </g>
+      <text x="461" y="246" fill="#121C30" font-size="23" font-weight="705" text-anchor="middle" font-family="ui-monospace,'SFMono-Regular',Consolas,monospace">{5}</text>
+    </g>
+  </g>
+</svg>

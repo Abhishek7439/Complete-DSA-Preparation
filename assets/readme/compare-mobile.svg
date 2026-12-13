@@ -1,0 +1,46 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="580" height="696" viewBox="0 0 580 696" role="img" aria-labelledby="title desc">
+  <title id="title">What changes when values repeat?</title>
+  <desc id="desc">A strict comparison can eliminate a half. With equal midpoint and right values, the duplicate endpoint can be dropped.</desc>
+  <defs>
+    <clipPath id="frame">
+      <rect width="580" height="696" rx="28" />
+    </clipPath>
+  </defs>
+  <g font-family="-apple-system,BlinkMacSystemFont,'Segoe UI',Arial,sans-serif" clip-path="url(#frame)">
+    <rect x="0" y="0" width="580" height="696" rx="0" fill="#EEF0F4" />
+    <g transform="translate(37 32)">
+      <text x="0" y="17" fill="#506078" font-size="17" font-weight="720" text-anchor="start" letter-spacing="2.3">DISTINCT VALUES</text>
+      <rect x="0" y="40" width="505" height="246" rx="20" fill="#FFFFFF" />
+      <text x="26" y="90" fill="#121C30" font-size="30" font-weight="770" text-anchor="start">Discard a whole half</text>
+      <rect x="26" y="117" width="51" height="51" rx="8" fill="#E5E9F0" />
+      <text x="51.5" y="152.19" fill="#4C596C" font-size="27" font-weight="700" text-anchor="middle" font-family="ui-monospace,'SFMono-Regular',Consolas,monospace">3</text>
+      <rect x="87" y="117" width="51" height="51" rx="8" fill="#E5E9F0" />
+      <text x="112.5" y="152.19" fill="#4C596C" font-size="27" font-weight="700" text-anchor="middle" font-family="ui-monospace,'SFMono-Regular',Consolas,monospace">4</text>
+      <rect x="148" y="117" width="51" height="51" rx="8" fill="#E5E9F0" />
+      <text x="173.5" y="152.19" fill="#4C596C" font-size="27" font-weight="700" text-anchor="middle" font-family="ui-monospace,'SFMono-Regular',Consolas,monospace">5</text>
+      <rect x="209" y="117" width="51" height="51" rx="8" fill="#FFBE49" />
+      <text x="234.5" y="152.19" fill="#121C30" font-size="27" font-weight="700" text-anchor="middle" font-family="ui-monospace,'SFMono-Regular',Consolas,monospace">1</text>
+      <rect x="270" y="117" width="51" height="51" rx="8" fill="#FFBE49" />
+      <text x="295.5" y="152.19" fill="#121C30" font-size="27" font-weight="700" text-anchor="middle" font-family="ui-monospace,'SFMono-Regular',Consolas,monospace">2</text>
+      <text x="26" y="215" fill="#121C30" font-size="24" font-weight="730" text-anchor="start" font-family="ui-monospace,'SFMono-Regular',Consolas,monospace">5 &gt; 2</text>
+      <text x="26" y="254" fill="#344259" font-size="23" font-weight="520" text-anchor="start">Move left past the midpoint.</text>
+    </g>
+    <g transform="translate(37 373)">
+      <text x="0" y="17" fill="#57529E" font-size="17" font-weight="720" text-anchor="start" letter-spacing="2.3">DUPLICATES ALLOWED</text>
+      <rect x="0" y="40" width="505" height="246" rx="20" fill="#121C30" />
+      <text x="26" y="90" fill="#F8F4EA" font-size="30" font-weight="770" text-anchor="start">Discard one endpoint</text>
+      <rect x="26" y="117" width="51" height="51" rx="8" fill="#33425B" />
+      <text x="51.5" y="152.19" fill="#F8F4EA" font-size="27" font-weight="700" text-anchor="middle" font-family="ui-monospace,'SFMono-Regular',Consolas,monospace">1</text>
+      <rect x="87" y="117" width="51" height="51" rx="8" fill="#33425B" />
+      <text x="112.5" y="152.19" fill="#F8F4EA" font-size="27" font-weight="700" text-anchor="middle" font-family="ui-monospace,'SFMono-Regular',Consolas,monospace">0</text>
+      <rect x="148" y="117" width="51" height="51" rx="8" fill="#62D1B9" />
+      <text x="173.5" y="152.19" fill="#121C30" font-size="27" font-weight="700" text-anchor="middle" font-family="ui-monospace,'SFMono-Regular',Consolas,monospace">1</text>
+      <rect x="209" y="117" width="51" height="51" rx="8" fill="#33425B" />
+      <text x="234.5" y="152.19" fill="#F8F4EA" font-size="27" font-weight="700" text-anchor="middle" font-family="ui-monospace,'SFMono-Regular',Consolas,monospace">1</text>
+      <rect x="270" y="117" width="51" height="51" rx="8" fill="#62D1B9" />
+      <text x="295.5" y="152.19" fill="#121C30" font-size="27" font-weight="700" text-anchor="middle" font-family="ui-monospace,'SFMono-Regular',Consolas,monospace">1</text>
+      <text x="26" y="215" fill="#FFBE49" font-size="24" font-weight="730" text-anchor="start" font-family="ui-monospace,'SFMono-Regular',Consolas,monospace">1 = 1</text>
+      <text x="26" y="254" fill="#E1E7F1" font-size="23" font-weight="520" text-anchor="start">Move right back by one.</text>
+    </g>
+  </g>
+</svg>
