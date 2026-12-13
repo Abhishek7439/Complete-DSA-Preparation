@@ -736,6 +736,7 @@ Two folders sit outside the generated topic list. Start with [Minimum Operations
 ## Semi-Eulerian Graph
 |  |
 | ------- |
+| [1844-replace-all-digits-with-characters](https://github.com/Abhishek7439/Complete-DSA-Preparation/tree/master/1844-replace-all-digits-with-characters) |
 | [2097-valid-arrangement-of-pairs](https://github.com/Abhishek7439/Complete-DSA-Preparation/tree/main/2097-valid-arrangement-of-pairs) |
 <!---LeetCode Topics End-->
 
