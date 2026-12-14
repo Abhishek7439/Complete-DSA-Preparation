@@ -220,6 +220,7 @@ Two folders sit outside the generated topic list. Start with [Minimum Operations
 | [1882-process-tasks-using-servers](https://github.com/Abhishek7439/Complete-DSA-Preparation/tree/main/1882-process-tasks-using-servers) |
 | [1914-cyclically-rotating-a-grid](https://github.com/Abhishek7439/Complete-DSA-Preparation/tree/main/1914-cyclically-rotating-a-grid) |
 | [2033-minimum-operations-to-make-a-uni-value-grid](https://github.com/Abhishek7439/Complete-DSA-Preparation/tree/main/2033-minimum-operations-to-make-a-uni-value-grid) |
+| [2088-count-fertile-pyramids-in-a-land](https://github.com/Abhishek7439/Complete-DSA-Preparation/tree/master/2088-count-fertile-pyramids-in-a-land) |
 | [2097-valid-arrangement-of-pairs](https://github.com/Abhishek7439/Complete-DSA-Preparation/tree/main/2097-valid-arrangement-of-pairs) |
 | [2126-destroying-asteroids](https://github.com/Abhishek7439/Complete-DSA-Preparation/tree/main/2126-destroying-asteroids) |
 | [2144-minimum-cost-of-buying-candies-with-discount](https://github.com/Abhishek7439/Complete-DSA-Preparation/tree/main/2144-minimum-cost-of-buying-candies-with-discount) |
@@ -399,6 +400,7 @@ Two folders sit outside the generated topic list. Start with [Minimum Operations
 | [1861-rotating-the-box](https://github.com/Abhishek7439/Complete-DSA-Preparation/tree/main/1861-rotating-the-box) |
 | [1914-cyclically-rotating-a-grid](https://github.com/Abhishek7439/Complete-DSA-Preparation/tree/main/1914-cyclically-rotating-a-grid) |
 | [2033-minimum-operations-to-make-a-uni-value-grid](https://github.com/Abhishek7439/Complete-DSA-Preparation/tree/main/2033-minimum-operations-to-make-a-uni-value-grid) |
+| [2088-count-fertile-pyramids-in-a-land](https://github.com/Abhishek7439/Complete-DSA-Preparation/tree/master/2088-count-fertile-pyramids-in-a-land) |
 | [3225-maximum-score-from-grid-operations](https://github.com/Abhishek7439/Complete-DSA-Preparation/tree/main/3225-maximum-score-from-grid-operations) |
 | [3567-minimum-absolute-difference-in-sliding-submatrix](https://github.com/Abhishek7439/Complete-DSA-Preparation/tree/main/3567-minimum-absolute-difference-in-sliding-submatrix) |
 | [3619-count-islands-with-total-value-divisible-by-k](https://github.com/Abhishek7439/Complete-DSA-Preparation/tree/main/3619-count-islands-with-total-value-divisible-by-k) |
@@ -416,6 +418,7 @@ Two folders sit outside the generated topic list. Start with [Minimum Operations
 | [1594-maximum-non-negative-product-in-a-matrix](https://github.com/Abhishek7439/Complete-DSA-Preparation/tree/main/1594-maximum-non-negative-product-in-a-matrix) |
 | [1871-jump-game-vii](https://github.com/Abhishek7439/Complete-DSA-Preparation/tree/main/1871-jump-game-vii) |
 | [2086-minimum-number-of-food-buckets-to-feed-the-hamsters](https://github.com/Abhishek7439/Complete-DSA-Preparation/tree/main/2086-minimum-number-of-food-buckets-to-feed-the-hamsters) |
+| [2088-count-fertile-pyramids-in-a-land](https://github.com/Abhishek7439/Complete-DSA-Preparation/tree/master/2088-count-fertile-pyramids-in-a-land) |
 | [2770-maximum-number-of-jumps-to-reach-the-last-index](https://github.com/Abhishek7439/Complete-DSA-Preparation/tree/main/2770-maximum-number-of-jumps-to-reach-the-last-index) |
 | [2911-minimum-changes-to-make-k-semi-palindromes](https://github.com/Abhishek7439/Complete-DSA-Preparation/tree/main/2911-minimum-changes-to-make-k-semi-palindromes) |
 | [3041-maximize-consecutive-elements-in-an-array-after-modification](https://github.com/Abhishek7439/Complete-DSA-Preparation/tree/main/3041-maximize-consecutive-elements-in-an-array-after-modification) |
