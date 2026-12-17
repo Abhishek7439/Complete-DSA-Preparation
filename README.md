@@ -274,6 +274,7 @@ Two folders sit outside the generated topic list. Start with [Minimum Operations
 | [3838-weighted-word-mapping](https://github.com/Abhishek7439/Complete-DSA-Preparation/tree/main/3838-weighted-word-mapping) |
 | [3841-palindromic-path-queries-in-a-tree](https://github.com/Abhishek7439/Complete-DSA-Preparation/tree/main/3841-palindromic-path-queries-in-a-tree) |
 | [3842-toggle-light-bulbs](https://github.com/Abhishek7439/Complete-DSA-Preparation/tree/main/3842-toggle-light-bulbs) |
+| [3872-longest-arithmetic-sequence-after-changing-at-most-one-element](https://github.com/Abhishek7439/Complete-DSA-Preparation/tree/master/3872-longest-arithmetic-sequence-after-changing-at-most-one-element) |
 | [3882-minimum-xor-path-in-a-grid](https://github.com/Abhishek7439/Complete-DSA-Preparation/tree/main/3882-minimum-xor-path-in-a-grid) |
 | [3934-smallest-unique-subarray](https://github.com/Abhishek7439/Complete-DSA-Preparation/tree/main/3934-smallest-unique-subarray) |
 | [3940-limit-occurrences-in-sorted-array](https://github.com/Abhishek7439/Complete-DSA-Preparation/tree/main/3940-limit-occurrences-in-sorted-array) |
@@ -682,6 +683,7 @@ Two folders sit outside the generated topic list. Start with [Minimum Operations
 | ------- |
 | [3411-maximum-subarray-with-equal-products](https://github.com/Abhishek7439/Complete-DSA-Preparation/tree/main/3411-maximum-subarray-with-equal-products) |
 | [3751-total-waviness-of-numbers-in-range-i](https://github.com/Abhishek7439/Complete-DSA-Preparation/tree/main/3751-total-waviness-of-numbers-in-range-i) |
+| [3872-longest-arithmetic-sequence-after-changing-at-most-one-element](https://github.com/Abhishek7439/Complete-DSA-Preparation/tree/master/3872-longest-arithmetic-sequence-after-changing-at-most-one-element) |
 ## Binary Tree
 |  |
 | ------- |
