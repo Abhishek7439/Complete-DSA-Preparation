@@ -252,6 +252,7 @@ Two folders sit outside the generated topic list. Start with [Minimum Operations
 | [3411-maximum-subarray-with-equal-products](https://github.com/Abhishek7439/Complete-DSA-Preparation/tree/main/3411-maximum-subarray-with-equal-products) |
 | [3420-count-non-decreasing-subarrays-after-k-operations](https://github.com/Abhishek7439/Complete-DSA-Preparation/tree/main/3420-count-non-decreasing-subarrays-after-k-operations) |
 | [3464-maximize-the-distance-between-points-on-a-square](https://github.com/Abhishek7439/Complete-DSA-Preparation/tree/main/3464-maximize-the-distance-between-points-on-a-square) |
+| [3500-minimum-cost-to-divide-array-into-subarrays](https://github.com/Abhishek7439/Complete-DSA-Preparation/tree/master/3500-minimum-cost-to-divide-array-into-subarrays) |
 | [3505-minimum-operations-to-make-elements-within-k-subarrays-equal](https://github.com/Abhishek7439/Complete-DSA-Preparation/tree/main/3505-minimum-operations-to-make-elements-within-k-subarrays-equal) |
 | [3559-number-of-ways-to-assign-edge-weights-ii](https://github.com/Abhishek7439/Complete-DSA-Preparation/tree/main/3559-number-of-ways-to-assign-edge-weights-ii) |
 | [3567-minimum-absolute-difference-in-sliding-submatrix](https://github.com/Abhishek7439/Complete-DSA-Preparation/tree/main/3567-minimum-absolute-difference-in-sliding-submatrix) |
@@ -430,6 +431,7 @@ Two folders sit outside the generated topic list. Start with [Minimum Operations
 | [3041-maximize-consecutive-elements-in-an-array-after-modification](https://github.com/Abhishek7439/Complete-DSA-Preparation/tree/main/3041-maximize-consecutive-elements-in-an-array-after-modification) |
 | [3129-find-all-possible-stable-binary-arrays-i](https://github.com/Abhishek7439/Complete-DSA-Preparation/tree/main/3129-find-all-possible-stable-binary-arrays-i) |
 | [3225-maximum-score-from-grid-operations](https://github.com/Abhishek7439/Complete-DSA-Preparation/tree/main/3225-maximum-score-from-grid-operations) |
+| [3500-minimum-cost-to-divide-array-into-subarrays](https://github.com/Abhishek7439/Complete-DSA-Preparation/tree/master/3500-minimum-cost-to-divide-array-into-subarrays) |
 | [3505-minimum-operations-to-make-elements-within-k-subarrays-equal](https://github.com/Abhishek7439/Complete-DSA-Preparation/tree/main/3505-minimum-operations-to-make-elements-within-k-subarrays-equal) |
 | [3559-number-of-ways-to-assign-edge-weights-ii](https://github.com/Abhishek7439/Complete-DSA-Preparation/tree/main/3559-number-of-ways-to-assign-edge-weights-ii) |
 | [3660-jump-game-ix](https://github.com/Abhishek7439/Complete-DSA-Preparation/tree/main/3660-jump-game-ix) |
@@ -653,6 +655,7 @@ Two folders sit outside the generated topic list. Start with [Minimum Operations
 | [3129-find-all-possible-stable-binary-arrays-i](https://github.com/Abhishek7439/Complete-DSA-Preparation/tree/main/3129-find-all-possible-stable-binary-arrays-i) |
 | [3225-maximum-score-from-grid-operations](https://github.com/Abhishek7439/Complete-DSA-Preparation/tree/main/3225-maximum-score-from-grid-operations) |
 | [3364-minimum-positive-sum-subarray](https://github.com/Abhishek7439/Complete-DSA-Preparation/tree/main/3364-minimum-positive-sum-subarray) |
+| [3500-minimum-cost-to-divide-array-into-subarrays](https://github.com/Abhishek7439/Complete-DSA-Preparation/tree/master/3500-minimum-cost-to-divide-array-into-subarrays) |
 ## Trie
 |  |
 | ------- |
@@ -750,6 +753,10 @@ Two folders sit outside the generated topic list. Start with [Minimum Operations
 | ------- |
 | [1844-replace-all-digits-with-characters](https://github.com/Abhishek7439/Complete-DSA-Preparation/tree/master/1844-replace-all-digits-with-characters) |
 | [2097-valid-arrangement-of-pairs](https://github.com/Abhishek7439/Complete-DSA-Preparation/tree/main/2097-valid-arrangement-of-pairs) |
+## Li Chao Tree
+|  |
+| ------- |
+| [3500-minimum-cost-to-divide-array-into-subarrays](https://github.com/Abhishek7439/Complete-DSA-Preparation/tree/master/3500-minimum-cost-to-divide-array-into-subarrays) |
 <!---LeetCode Topics End-->
 
 </details>
