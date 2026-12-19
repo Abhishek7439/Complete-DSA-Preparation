@@ -219,6 +219,7 @@ Two folders sit outside the generated topic list. Start with [Minimum Operations
 | [1861-rotating-the-box](https://github.com/Abhishek7439/Complete-DSA-Preparation/tree/main/1861-rotating-the-box) |
 | [1882-process-tasks-using-servers](https://github.com/Abhishek7439/Complete-DSA-Preparation/tree/main/1882-process-tasks-using-servers) |
 | [1914-cyclically-rotating-a-grid](https://github.com/Abhishek7439/Complete-DSA-Preparation/tree/main/1914-cyclically-rotating-a-grid) |
+| [1961-check-if-string-is-a-prefix-of-array](https://github.com/Abhishek7439/Complete-DSA-Preparation/tree/master/1961-check-if-string-is-a-prefix-of-array) |
 | [1992-find-all-groups-of-farmland](https://github.com/Abhishek7439/Complete-DSA-Preparation/tree/master/1992-find-all-groups-of-farmland) |
 | [2033-minimum-operations-to-make-a-uni-value-grid](https://github.com/Abhishek7439/Complete-DSA-Preparation/tree/main/2033-minimum-operations-to-make-a-uni-value-grid) |
 | [2088-count-fertile-pyramids-in-a-land](https://github.com/Abhishek7439/Complete-DSA-Preparation/tree/master/2088-count-fertile-pyramids-in-a-land) |
@@ -330,6 +331,7 @@ Two folders sit outside the generated topic list. Start with [Minimum Operations
 | [1784-check-if-binary-string-has-at-most-one-segment-of-ones](https://github.com/Abhishek7439/Complete-DSA-Preparation/tree/main/1784-check-if-binary-string-has-at-most-one-segment-of-ones) |
 | [1844-replace-all-digits-with-characters](https://github.com/Abhishek7439/Complete-DSA-Preparation/tree/master/1844-replace-all-digits-with-characters) |
 | [1871-jump-game-vii](https://github.com/Abhishek7439/Complete-DSA-Preparation/tree/main/1871-jump-game-vii) |
+| [1961-check-if-string-is-a-prefix-of-array](https://github.com/Abhishek7439/Complete-DSA-Preparation/tree/master/1961-check-if-string-is-a-prefix-of-array) |
 | [2086-minimum-number-of-food-buckets-to-feed-the-hamsters](https://github.com/Abhishek7439/Complete-DSA-Preparation/tree/main/2086-minimum-number-of-food-buckets-to-feed-the-hamsters) |
 | [2124-check-if-all-as-appears-before-all-bs](https://github.com/Abhishek7439/Complete-DSA-Preparation/tree/main/2124-check-if-all-as-appears-before-all-bs) |
 | [2243-calculate-digit-sum-of-a-string](https://github.com/Abhishek7439/Complete-DSA-Preparation/tree/main/2243-calculate-digit-sum-of-a-string) |
@@ -560,6 +562,7 @@ Two folders sit outside the generated topic list. Start with [Minimum Operations
 | [1385-find-the-distance-value-between-two-arrays](https://github.com/Abhishek7439/Complete-DSA-Preparation/tree/main/1385-find-the-distance-value-between-two-arrays) |
 | [1855-maximum-distance-between-a-pair-of-values](https://github.com/Abhishek7439/Complete-DSA-Preparation/tree/main/1855-maximum-distance-between-a-pair-of-values) |
 | [1861-rotating-the-box](https://github.com/Abhishek7439/Complete-DSA-Preparation/tree/main/1861-rotating-the-box) |
+| [1961-check-if-string-is-a-prefix-of-array](https://github.com/Abhishek7439/Complete-DSA-Preparation/tree/master/1961-check-if-string-is-a-prefix-of-array) |
 | [2161-partition-array-according-to-given-pivot](https://github.com/Abhishek7439/Complete-DSA-Preparation/tree/main/2161-partition-array-according-to-given-pivot) |
 | [2540-minimum-common-value](https://github.com/Abhishek7439/Complete-DSA-Preparation/tree/main/2540-minimum-common-value) |
 | [2911-minimum-changes-to-make-k-semi-palindromes](https://github.com/Abhishek7439/Complete-DSA-Preparation/tree/main/2911-minimum-changes-to-make-k-semi-palindromes) |
