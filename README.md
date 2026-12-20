@@ -224,6 +224,7 @@ Two folders sit outside the generated topic list. Start with [Minimum Operations
 | [2033-minimum-operations-to-make-a-uni-value-grid](https://github.com/Abhishek7439/Complete-DSA-Preparation/tree/main/2033-minimum-operations-to-make-a-uni-value-grid) |
 | [2088-count-fertile-pyramids-in-a-land](https://github.com/Abhishek7439/Complete-DSA-Preparation/tree/master/2088-count-fertile-pyramids-in-a-land) |
 | [2097-valid-arrangement-of-pairs](https://github.com/Abhishek7439/Complete-DSA-Preparation/tree/main/2097-valid-arrangement-of-pairs) |
+| [2104-sum-of-subarray-ranges](https://github.com/Abhishek7439/Complete-DSA-Preparation/tree/master/2104-sum-of-subarray-ranges) |
 | [2126-destroying-asteroids](https://github.com/Abhishek7439/Complete-DSA-Preparation/tree/main/2126-destroying-asteroids) |
 | [2144-minimum-cost-of-buying-candies-with-discount](https://github.com/Abhishek7439/Complete-DSA-Preparation/tree/main/2144-minimum-cost-of-buying-candies-with-discount) |
 | [2161-partition-array-according-to-given-pivot](https://github.com/Abhishek7439/Complete-DSA-Preparation/tree/main/2161-partition-array-according-to-given-pivot) |
@@ -631,6 +632,7 @@ Two folders sit outside the generated topic list. Start with [Minimum Operations
 ## Stack
 |  |
 | ------- |
+| [2104-sum-of-subarray-ranges](https://github.com/Abhishek7439/Complete-DSA-Preparation/tree/master/2104-sum-of-subarray-ranges) |
 | [3420-count-non-decreasing-subarrays-after-k-operations](https://github.com/Abhishek7439/Complete-DSA-Preparation/tree/main/3420-count-non-decreasing-subarrays-after-k-operations) |
 | [3561-resulting-string-after-adjacent-removals](https://github.com/Abhishek7439/Complete-DSA-Preparation/tree/main/3561-resulting-string-after-adjacent-removals) |
 ## Queue
@@ -640,6 +642,7 @@ Two folders sit outside the generated topic list. Start with [Minimum Operations
 ## Monotonic Stack
 |  |
 | ------- |
+| [2104-sum-of-subarray-ranges](https://github.com/Abhishek7439/Complete-DSA-Preparation/tree/master/2104-sum-of-subarray-ranges) |
 | [3420-count-non-decreasing-subarrays-after-k-operations](https://github.com/Abhishek7439/Complete-DSA-Preparation/tree/main/3420-count-non-decreasing-subarrays-after-k-operations) |
 ## Monotonic Queue
 |  |
