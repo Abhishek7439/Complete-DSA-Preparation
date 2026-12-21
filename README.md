@@ -333,6 +333,7 @@ Two folders sit outside the generated topic list. Start with [Minimum Operations
 | [1844-replace-all-digits-with-characters](https://github.com/Abhishek7439/Complete-DSA-Preparation/tree/master/1844-replace-all-digits-with-characters) |
 | [1871-jump-game-vii](https://github.com/Abhishek7439/Complete-DSA-Preparation/tree/main/1871-jump-game-vii) |
 | [1961-check-if-string-is-a-prefix-of-array](https://github.com/Abhishek7439/Complete-DSA-Preparation/tree/master/1961-check-if-string-is-a-prefix-of-array) |
+| [2060-check-if-an-original-string-exists-given-two-encoded-strings](https://github.com/Abhishek7439/Complete-DSA-Preparation/tree/master/2060-check-if-an-original-string-exists-given-two-encoded-strings) |
 | [2086-minimum-number-of-food-buckets-to-feed-the-hamsters](https://github.com/Abhishek7439/Complete-DSA-Preparation/tree/main/2086-minimum-number-of-food-buckets-to-feed-the-hamsters) |
 | [2124-check-if-all-as-appears-before-all-bs](https://github.com/Abhishek7439/Complete-DSA-Preparation/tree/main/2124-check-if-all-as-appears-before-all-bs) |
 | [2243-calculate-digit-sum-of-a-string](https://github.com/Abhishek7439/Complete-DSA-Preparation/tree/main/2243-calculate-digit-sum-of-a-string) |
@@ -427,6 +428,7 @@ Two folders sit outside the generated topic list. Start with [Minimum Operations
 | [1524-number-of-sub-arrays-with-odd-sum](https://github.com/Abhishek7439/Complete-DSA-Preparation/tree/main/1524-number-of-sub-arrays-with-odd-sum) |
 | [1594-maximum-non-negative-product-in-a-matrix](https://github.com/Abhishek7439/Complete-DSA-Preparation/tree/main/1594-maximum-non-negative-product-in-a-matrix) |
 | [1871-jump-game-vii](https://github.com/Abhishek7439/Complete-DSA-Preparation/tree/main/1871-jump-game-vii) |
+| [2060-check-if-an-original-string-exists-given-two-encoded-strings](https://github.com/Abhishek7439/Complete-DSA-Preparation/tree/master/2060-check-if-an-original-string-exists-given-two-encoded-strings) |
 | [2086-minimum-number-of-food-buckets-to-feed-the-hamsters](https://github.com/Abhishek7439/Complete-DSA-Preparation/tree/main/2086-minimum-number-of-food-buckets-to-feed-the-hamsters) |
 | [2088-count-fertile-pyramids-in-a-land](https://github.com/Abhishek7439/Complete-DSA-Preparation/tree/master/2088-count-fertile-pyramids-in-a-land) |
 | [2770-maximum-number-of-jumps-to-reach-the-last-index](https://github.com/Abhishek7439/Complete-DSA-Preparation/tree/main/2770-maximum-number-of-jumps-to-reach-the-last-index) |
