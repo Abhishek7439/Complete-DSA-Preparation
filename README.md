@@ -337,6 +337,7 @@ Two folders sit outside the generated topic list. Start with [Minimum Operations
 | [2086-minimum-number-of-food-buckets-to-feed-the-hamsters](https://github.com/Abhishek7439/Complete-DSA-Preparation/tree/main/2086-minimum-number-of-food-buckets-to-feed-the-hamsters) |
 | [2124-check-if-all-as-appears-before-all-bs](https://github.com/Abhishek7439/Complete-DSA-Preparation/tree/main/2124-check-if-all-as-appears-before-all-bs) |
 | [2243-calculate-digit-sum-of-a-string](https://github.com/Abhishek7439/Complete-DSA-Preparation/tree/main/2243-calculate-digit-sum-of-a-string) |
+| [2262-total-appeal-of-a-string](https://github.com/Abhishek7439/Complete-DSA-Preparation/tree/master/2262-total-appeal-of-a-string) |
 | [2301-match-substring-after-replacement](https://github.com/Abhishek7439/Complete-DSA-Preparation/tree/main/2301-match-substring-after-replacement) |
 | [2409-count-days-spent-together](https://github.com/Abhishek7439/Complete-DSA-Preparation/tree/main/2409-count-days-spent-together) |
 | [2452-words-within-two-edits-of-dictionary](https://github.com/Abhishek7439/Complete-DSA-Preparation/tree/main/2452-words-within-two-edits-of-dictionary) |
@@ -432,6 +433,7 @@ Two folders sit outside the generated topic list. Start with [Minimum Operations
 | [2060-check-if-an-original-string-exists-given-two-encoded-strings](https://github.com/Abhishek7439/Complete-DSA-Preparation/tree/master/2060-check-if-an-original-string-exists-given-two-encoded-strings) |
 | [2086-minimum-number-of-food-buckets-to-feed-the-hamsters](https://github.com/Abhishek7439/Complete-DSA-Preparation/tree/main/2086-minimum-number-of-food-buckets-to-feed-the-hamsters) |
 | [2088-count-fertile-pyramids-in-a-land](https://github.com/Abhishek7439/Complete-DSA-Preparation/tree/master/2088-count-fertile-pyramids-in-a-land) |
+| [2262-total-appeal-of-a-string](https://github.com/Abhishek7439/Complete-DSA-Preparation/tree/master/2262-total-appeal-of-a-string) |
 | [2770-maximum-number-of-jumps-to-reach-the-last-index](https://github.com/Abhishek7439/Complete-DSA-Preparation/tree/main/2770-maximum-number-of-jumps-to-reach-the-last-index) |
 | [2911-minimum-changes-to-make-k-semi-palindromes](https://github.com/Abhishek7439/Complete-DSA-Preparation/tree/main/2911-minimum-changes-to-make-k-semi-palindromes) |
 | [3041-maximize-consecutive-elements-in-an-array-after-modification](https://github.com/Abhishek7439/Complete-DSA-Preparation/tree/main/3041-maximize-consecutive-elements-in-an-array-after-modification) |
@@ -534,6 +536,7 @@ Two folders sit outside the generated topic list. Start with [Minimum Operations
 | [1357-apply-discount-every-n-orders](https://github.com/Abhishek7439/Complete-DSA-Preparation/tree/main/1357-apply-discount-every-n-orders) |
 | [1674-minimum-moves-to-make-array-complementary](https://github.com/Abhishek7439/Complete-DSA-Preparation/tree/main/1674-minimum-moves-to-make-array-complementary) |
 | [2196-create-binary-tree-from-descriptions](https://github.com/Abhishek7439/Complete-DSA-Preparation/tree/main/2196-create-binary-tree-from-descriptions) |
+| [2262-total-appeal-of-a-string](https://github.com/Abhishek7439/Complete-DSA-Preparation/tree/master/2262-total-appeal-of-a-string) |
 | [2295-replace-elements-in-an-array](https://github.com/Abhishek7439/Complete-DSA-Preparation/tree/main/2295-replace-elements-in-an-array) |
 | [2301-match-substring-after-replacement](https://github.com/Abhishek7439/Complete-DSA-Preparation/tree/main/2301-match-substring-after-replacement) |
 | [2540-minimum-common-value](https://github.com/Abhishek7439/Complete-DSA-Preparation/tree/main/2540-minimum-common-value) |
