@@ -297,6 +297,7 @@ Two folders sit outside the generated topic list. Start with [Minimum Operations
 | [0002-add-two-numbers](https://github.com/Abhishek7439/Complete-DSA-Preparation/tree/main/0002-add-two-numbers) |
 | [0009-palindrome-number](https://github.com/Abhishek7439/Complete-DSA-Preparation/tree/main/0009-palindrome-number) |
 | [0048-rotate-image](https://github.com/Abhishek7439/Complete-DSA-Preparation/tree/main/0048-rotate-image) |
+| [0319-bulb-switcher](https://github.com/Abhishek7439/Complete-DSA-Preparation/tree/master/0319-bulb-switcher) |
 | [0396-rotate-function](https://github.com/Abhishek7439/Complete-DSA-Preparation/tree/main/0396-rotate-function) |
 | [0453-minimum-moves-to-equal-array-elements](https://github.com/Abhishek7439/Complete-DSA-Preparation/tree/main/0453-minimum-moves-to-equal-array-elements) |
 | [0462-minimum-moves-to-equal-array-elements-ii](https://github.com/Abhishek7439/Complete-DSA-Preparation/tree/main/0462-minimum-moves-to-equal-array-elements-ii) |
@@ -773,6 +774,10 @@ Two folders sit outside the generated topic list. Start with [Minimum Operations
 |  |
 | ------- |
 | [3500-minimum-cost-to-divide-array-into-subarrays](https://github.com/Abhishek7439/Complete-DSA-Preparation/tree/master/3500-minimum-cost-to-divide-array-into-subarrays) |
+## Brainteaser
+|  |
+| ------- |
+| [0319-bulb-switcher](https://github.com/Abhishek7439/Complete-DSA-Preparation/tree/master/0319-bulb-switcher) |
 <!---LeetCode Topics End-->
 
 </details>
