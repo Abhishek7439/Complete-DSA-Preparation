@@ -286,6 +286,7 @@ Two folders sit outside the generated topic list. Start with [Minimum Operations
 ## Bit Manipulation
 |  |
 | ------- |
+| [0672-bulb-switcher-ii](https://github.com/Abhishek7439/Complete-DSA-Preparation/tree/master/0672-bulb-switcher-ii) |
 | [2657-find-the-prefix-common-array-of-two-arrays](https://github.com/Abhishek7439/Complete-DSA-Preparation/tree/main/2657-find-the-prefix-common-array-of-two-arrays) |
 | [3559-number-of-ways-to-assign-edge-weights-ii](https://github.com/Abhishek7439/Complete-DSA-Preparation/tree/main/3559-number-of-ways-to-assign-edge-weights-ii) |
 | [3644-maximum-k-to-sort-a-permutation](https://github.com/Abhishek7439/Complete-DSA-Preparation/tree/main/3644-maximum-k-to-sort-a-permutation) |
@@ -301,6 +302,7 @@ Two folders sit outside the generated topic list. Start with [Minimum Operations
 | [0396-rotate-function](https://github.com/Abhishek7439/Complete-DSA-Preparation/tree/main/0396-rotate-function) |
 | [0453-minimum-moves-to-equal-array-elements](https://github.com/Abhishek7439/Complete-DSA-Preparation/tree/main/0453-minimum-moves-to-equal-array-elements) |
 | [0462-minimum-moves-to-equal-array-elements-ii](https://github.com/Abhishek7439/Complete-DSA-Preparation/tree/main/0462-minimum-moves-to-equal-array-elements-ii) |
+| [0672-bulb-switcher-ii](https://github.com/Abhishek7439/Complete-DSA-Preparation/tree/master/0672-bulb-switcher-ii) |
 | [0788-rotated-digits](https://github.com/Abhishek7439/Complete-DSA-Preparation/tree/main/0788-rotated-digits) |
 | [1201-ugly-number-iii](https://github.com/Abhishek7439/Complete-DSA-Preparation/tree/main/1201-ugly-number-iii) |
 | [1352-product-of-the-last-k-numbers](https://github.com/Abhishek7439/Complete-DSA-Preparation/tree/main/1352-product-of-the-last-k-numbers) |
@@ -361,6 +363,7 @@ Two folders sit outside the generated topic list. Start with [Minimum Operations
 ## Depth-First Search
 |  |
 | ------- |
+| [0672-bulb-switcher-ii](https://github.com/Abhishek7439/Complete-DSA-Preparation/tree/master/0672-bulb-switcher-ii) |
 | [1202-smallest-string-with-swaps](https://github.com/Abhishek7439/Complete-DSA-Preparation/tree/main/1202-smallest-string-with-swaps) |
 | [1203-sort-items-by-groups-respecting-dependencies](https://github.com/Abhishek7439/Complete-DSA-Preparation/tree/main/1203-sort-items-by-groups-respecting-dependencies) |
 | [1254-number-of-closed-islands](https://github.com/Abhishek7439/Complete-DSA-Preparation/tree/main/1254-number-of-closed-islands) |
@@ -379,6 +382,7 @@ Two folders sit outside the generated topic list. Start with [Minimum Operations
 ## Breadth-First Search
 |  |
 | ------- |
+| [0672-bulb-switcher-ii](https://github.com/Abhishek7439/Complete-DSA-Preparation/tree/master/0672-bulb-switcher-ii) |
 | [1202-smallest-string-with-swaps](https://github.com/Abhishek7439/Complete-DSA-Preparation/tree/main/1202-smallest-string-with-swaps) |
 | [1203-sort-items-by-groups-respecting-dependencies](https://github.com/Abhishek7439/Complete-DSA-Preparation/tree/main/1203-sort-items-by-groups-respecting-dependencies) |
 | [1254-number-of-closed-islands](https://github.com/Abhishek7439/Complete-DSA-Preparation/tree/main/1254-number-of-closed-islands) |
