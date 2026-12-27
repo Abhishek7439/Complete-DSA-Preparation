@@ -325,6 +325,7 @@ Two folders sit outside the generated topic list. Start with [Minimum Operations
 | [3761-minimum-absolute-distance-between-mirror-pairs](https://github.com/Abhishek7439/Complete-DSA-Preparation/tree/main/3761-minimum-absolute-distance-between-mirror-pairs) |
 | [3783-mirror-distance-of-an-integer](https://github.com/Abhishek7439/Complete-DSA-Preparation/tree/main/3783-mirror-distance-of-an-integer) |
 | [3789-minimum-cost-to-acquire-required-items](https://github.com/Abhishek7439/Complete-DSA-Preparation/tree/main/3789-minimum-cost-to-acquire-required-items) |
+| [3894-traffic-signal-color](https://github.com/Abhishek7439/Complete-DSA-Preparation/tree/master/3894-traffic-signal-color) |
 ## String
 |  |
 | ------- |
@@ -357,6 +358,7 @@ Two folders sit outside the generated topic list. Start with [Minimum Operations
 | [3838-weighted-word-mapping](https://github.com/Abhishek7439/Complete-DSA-Preparation/tree/main/3838-weighted-word-mapping) |
 | [3841-palindromic-path-queries-in-a-tree](https://github.com/Abhishek7439/Complete-DSA-Preparation/tree/main/3841-palindromic-path-queries-in-a-tree) |
 | [3884-first-matching-character-from-both-ends](https://github.com/Abhishek7439/Complete-DSA-Preparation/tree/main/3884-first-matching-character-from-both-ends) |
+| [3894-traffic-signal-color](https://github.com/Abhishek7439/Complete-DSA-Preparation/tree/master/3894-traffic-signal-color) |
 | [3941-password-strength](https://github.com/Abhishek7439/Complete-DSA-Preparation/tree/main/3941-password-strength) |
 | [3970-shortest-path-with-at-most-k-consecutive-identical-characters](https://github.com/Abhishek7439/Complete-DSA-Preparation/tree/main/3970-shortest-path-with-at-most-k-consecutive-identical-characters) |
 | [3983-subsequence-after-one-replacement](https://github.com/Abhishek7439/Complete-DSA-Preparation/tree/main/3983-subsequence-after-one-replacement) |
@@ -621,6 +623,7 @@ Two folders sit outside the generated topic list. Start with [Minimum Operations
 | [3561-resulting-string-after-adjacent-removals](https://github.com/Abhishek7439/Complete-DSA-Preparation/tree/main/3561-resulting-string-after-adjacent-removals) |
 | [3838-weighted-word-mapping](https://github.com/Abhishek7439/Complete-DSA-Preparation/tree/main/3838-weighted-word-mapping) |
 | [3842-toggle-light-bulbs](https://github.com/Abhishek7439/Complete-DSA-Preparation/tree/main/3842-toggle-light-bulbs) |
+| [3894-traffic-signal-color](https://github.com/Abhishek7439/Complete-DSA-Preparation/tree/master/3894-traffic-signal-color) |
 ## Ordered Set
 |  |
 | ------- |
