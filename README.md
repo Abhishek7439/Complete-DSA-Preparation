@@ -283,6 +283,7 @@ Two folders sit outside the generated topic list. Start with [Minimum Operations
 | [3940-limit-occurrences-in-sorted-array](https://github.com/Abhishek7439/Complete-DSA-Preparation/tree/main/3940-limit-occurrences-in-sorted-array) |
 | [3946-maximum-number-of-items-from-sale-i](https://github.com/Abhishek7439/Complete-DSA-Preparation/tree/main/3946-maximum-number-of-items-from-sale-i) |
 | [3947-maximum-number-of-items-from-sale-ii](https://github.com/Abhishek7439/Complete-DSA-Preparation/tree/main/3947-maximum-number-of-items-from-sale-ii) |
+| [3964-minimum-lights-to-illuminate-a-road](https://github.com/Abhishek7439/Complete-DSA-Preparation/tree/master/3964-minimum-lights-to-illuminate-a-road) |
 ## Bit Manipulation
 |  |
 | ------- |
@@ -680,6 +681,7 @@ Two folders sit outside the generated topic list. Start with [Minimum Operations
 | [3225-maximum-score-from-grid-operations](https://github.com/Abhishek7439/Complete-DSA-Preparation/tree/main/3225-maximum-score-from-grid-operations) |
 | [3364-minimum-positive-sum-subarray](https://github.com/Abhishek7439/Complete-DSA-Preparation/tree/main/3364-minimum-positive-sum-subarray) |
 | [3500-minimum-cost-to-divide-array-into-subarrays](https://github.com/Abhishek7439/Complete-DSA-Preparation/tree/master/3500-minimum-cost-to-divide-array-into-subarrays) |
+| [3964-minimum-lights-to-illuminate-a-road](https://github.com/Abhishek7439/Complete-DSA-Preparation/tree/master/3964-minimum-lights-to-illuminate-a-road) |
 ## Trie
 |  |
 | ------- |
