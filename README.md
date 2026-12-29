@@ -256,6 +256,7 @@ Two folders sit outside the generated topic list. Start with [Minimum Operations
 | [3464-maximize-the-distance-between-points-on-a-square](https://github.com/Abhishek7439/Complete-DSA-Preparation/tree/main/3464-maximize-the-distance-between-points-on-a-square) |
 | [3500-minimum-cost-to-divide-array-into-subarrays](https://github.com/Abhishek7439/Complete-DSA-Preparation/tree/master/3500-minimum-cost-to-divide-array-into-subarrays) |
 | [3505-minimum-operations-to-make-elements-within-k-subarrays-equal](https://github.com/Abhishek7439/Complete-DSA-Preparation/tree/main/3505-minimum-operations-to-make-elements-within-k-subarrays-equal) |
+| [3530-maximum-profit-from-valid-topological-order-in-dag](https://github.com/Abhishek7439/Complete-DSA-Preparation/tree/master/3530-maximum-profit-from-valid-topological-order-in-dag) |
 | [3559-number-of-ways-to-assign-edge-weights-ii](https://github.com/Abhishek7439/Complete-DSA-Preparation/tree/main/3559-number-of-ways-to-assign-edge-weights-ii) |
 | [3567-minimum-absolute-difference-in-sliding-submatrix](https://github.com/Abhishek7439/Complete-DSA-Preparation/tree/main/3567-minimum-absolute-difference-in-sliding-submatrix) |
 | [3619-count-islands-with-total-value-divisible-by-k](https://github.com/Abhishek7439/Complete-DSA-Preparation/tree/main/3619-count-islands-with-total-value-divisible-by-k) |
@@ -289,6 +290,7 @@ Two folders sit outside the generated topic list. Start with [Minimum Operations
 | ------- |
 | [0672-bulb-switcher-ii](https://github.com/Abhishek7439/Complete-DSA-Preparation/tree/master/0672-bulb-switcher-ii) |
 | [2657-find-the-prefix-common-array-of-two-arrays](https://github.com/Abhishek7439/Complete-DSA-Preparation/tree/main/2657-find-the-prefix-common-array-of-two-arrays) |
+| [3530-maximum-profit-from-valid-topological-order-in-dag](https://github.com/Abhishek7439/Complete-DSA-Preparation/tree/master/3530-maximum-profit-from-valid-topological-order-in-dag) |
 | [3559-number-of-ways-to-assign-edge-weights-ii](https://github.com/Abhishek7439/Complete-DSA-Preparation/tree/main/3559-number-of-ways-to-assign-edge-weights-ii) |
 | [3644-maximum-k-to-sort-a-permutation](https://github.com/Abhishek7439/Complete-DSA-Preparation/tree/main/3644-maximum-k-to-sort-a-permutation) |
 | [3841-palindromic-path-queries-in-a-tree](https://github.com/Abhishek7439/Complete-DSA-Preparation/tree/main/3841-palindromic-path-queries-in-a-tree) |
@@ -449,6 +451,7 @@ Two folders sit outside the generated topic list. Start with [Minimum Operations
 | [3225-maximum-score-from-grid-operations](https://github.com/Abhishek7439/Complete-DSA-Preparation/tree/main/3225-maximum-score-from-grid-operations) |
 | [3500-minimum-cost-to-divide-array-into-subarrays](https://github.com/Abhishek7439/Complete-DSA-Preparation/tree/master/3500-minimum-cost-to-divide-array-into-subarrays) |
 | [3505-minimum-operations-to-make-elements-within-k-subarrays-equal](https://github.com/Abhishek7439/Complete-DSA-Preparation/tree/main/3505-minimum-operations-to-make-elements-within-k-subarrays-equal) |
+| [3530-maximum-profit-from-valid-topological-order-in-dag](https://github.com/Abhishek7439/Complete-DSA-Preparation/tree/master/3530-maximum-profit-from-valid-topological-order-in-dag) |
 | [3559-number-of-ways-to-assign-edge-weights-ii](https://github.com/Abhishek7439/Complete-DSA-Preparation/tree/main/3559-number-of-ways-to-assign-edge-weights-ii) |
 | [3660-jump-game-ix](https://github.com/Abhishek7439/Complete-DSA-Preparation/tree/main/3660-jump-game-ix) |
 | [3665-twisted-mirror-path-count](https://github.com/Abhishek7439/Complete-DSA-Preparation/tree/main/3665-twisted-mirror-path-count) |
@@ -490,6 +493,7 @@ Two folders sit outside the generated topic list. Start with [Minimum Operations
 | [1203-sort-items-by-groups-respecting-dependencies](https://github.com/Abhishek7439/Complete-DSA-Preparation/tree/main/1203-sort-items-by-groups-respecting-dependencies) |
 | [2076-process-restricted-friend-requests](https://github.com/Abhishek7439/Complete-DSA-Preparation/tree/main/2076-process-restricted-friend-requests) |
 | [2097-valid-arrangement-of-pairs](https://github.com/Abhishek7439/Complete-DSA-Preparation/tree/main/2097-valid-arrangement-of-pairs) |
+| [3530-maximum-profit-from-valid-topological-order-in-dag](https://github.com/Abhishek7439/Complete-DSA-Preparation/tree/master/3530-maximum-profit-from-valid-topological-order-in-dag) |
 | [3970-shortest-path-with-at-most-k-consecutive-identical-characters](https://github.com/Abhishek7439/Complete-DSA-Preparation/tree/main/3970-shortest-path-with-at-most-k-consecutive-identical-characters) |
 ## Heap (Priority Queue)
 |  |
@@ -762,6 +766,7 @@ Two folders sit outside the generated topic list. Start with [Minimum Operations
 |  |
 | ------- |
 | [1203-sort-items-by-groups-respecting-dependencies](https://github.com/Abhishek7439/Complete-DSA-Preparation/tree/main/1203-sort-items-by-groups-respecting-dependencies) |
+| [3530-maximum-profit-from-valid-topological-order-in-dag](https://github.com/Abhishek7439/Complete-DSA-Preparation/tree/master/3530-maximum-profit-from-valid-topological-order-in-dag) |
 ## Directed Acyclic Graph
 |  |
 | ------- |
@@ -787,6 +792,10 @@ Two folders sit outside the generated topic list. Start with [Minimum Operations
 |  |
 | ------- |
 | [0319-bulb-switcher](https://github.com/Abhishek7439/Complete-DSA-Preparation/tree/master/0319-bulb-switcher) |
+## Bitmask
+|  |
+| ------- |
+| [3530-maximum-profit-from-valid-topological-order-in-dag](https://github.com/Abhishek7439/Complete-DSA-Preparation/tree/master/3530-maximum-profit-from-valid-topological-order-in-dag) |
 <!---LeetCode Topics End-->
 
 </details>
