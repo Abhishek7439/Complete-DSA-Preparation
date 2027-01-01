@@ -603,6 +603,7 @@ Two folders sit outside the generated topic list. Start with [Minimum Operations
 | [0033-search-in-rotated-sorted-array](https://github.com/Abhishek7439/Complete-DSA-Preparation/tree/main/0033-search-in-rotated-sorted-array) |
 | [0153-find-minimum-in-rotated-sorted-array](https://github.com/Abhishek7439/Complete-DSA-Preparation/tree/main/0153-find-minimum-in-rotated-sorted-array) |
 | [0154-find-minimum-in-rotated-sorted-array-ii](https://github.com/Abhishek7439/Complete-DSA-Preparation/tree/main/0154-find-minimum-in-rotated-sorted-array-ii) |
+| [0278-first-bad-version](https://github.com/Abhishek7439/Complete-DSA-Preparation/tree/master/0278-first-bad-version) |
 | [1201-ugly-number-iii](https://github.com/Abhishek7439/Complete-DSA-Preparation/tree/main/1201-ugly-number-iii) |
 | [1385-find-the-distance-value-between-two-arrays](https://github.com/Abhishek7439/Complete-DSA-Preparation/tree/main/1385-find-the-distance-value-between-two-arrays) |
 | [1855-maximum-distance-between-a-pair-of-values](https://github.com/Abhishek7439/Complete-DSA-Preparation/tree/main/1855-maximum-distance-between-a-pair-of-values) |
@@ -801,6 +802,10 @@ Two folders sit outside the generated topic list. Start with [Minimum Operations
 |  |
 | ------- |
 | [3530-maximum-profit-from-valid-topological-order-in-dag](https://github.com/Abhishek7439/Complete-DSA-Preparation/tree/master/3530-maximum-profit-from-valid-topological-order-in-dag) |
+## Interactive
+|  |
+| ------- |
+| [0278-first-bad-version](https://github.com/Abhishek7439/Complete-DSA-Preparation/tree/master/0278-first-bad-version) |
 <!---LeetCode Topics End-->
 
 </details>
